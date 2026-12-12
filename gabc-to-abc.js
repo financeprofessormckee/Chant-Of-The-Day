@@ -72,10 +72,13 @@
         var idx = ch.charCodeAt(0) - 97; // 'a' -> 0
         if (idx < 0 || idx > 12) continue; // not a pitch letter (markup / shape)
 
-        // An accidental mark immediately after the letter sets this position's state.
+        // A standalone alteration sets the state without adding a sung note.
         var next = inside[j + 1];
-        if (next === "x" || next === "#") { accidentals[ch] = next; j++; }
-        else if (next === "y") { accidentals[ch] = "y"; j++; }
+        if (next === "x" || next === "y" || next === "#") {
+          accidentals[ch] = next;
+          j++;
+          continue;
+        }
 
         var state = accidentals[ch];
         var prefix = state === "x" ? "_" : state === "#" ? "^" : state === "y" ? "=" : "";
