@@ -131,6 +131,11 @@ python -m http.server 8767
 then open <http://localhost:8767/>. (Opening `index.html` straight from disk also
 works, since the data is loaded as scripts, not fetched.)
 
+### Calendar tests
+
+Run `node tests/model-tests.cjs` from the repository root to check date resolution
+in both calendars against published dates. The tests use only Node.js built-ins.
+
 ---
 
 ## Adding or fixing chant data
