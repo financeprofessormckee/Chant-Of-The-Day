@@ -233,6 +233,13 @@ source corrections, and wrong-note reports are all useful.
 
 ---
 
+## Test GABC-to-ABC conversion
+
+Run `node tests/gabc-to-abc-tests.cjs` from the repository root. The test uses
+three bundled chant scores to check the legacy converter's pitch sequences.
+
+---
+
 ## Licensing
 
 Chant **melodies** are public domain. gabc scores adapted from GregoBase are
