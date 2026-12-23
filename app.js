@@ -256,6 +256,10 @@ function partsForDay(day) {
       if (k) out.push({ part: part, label: partLabel(part), entry: getPart(k, part, day.commonKey), from: null });
       return;
     }
+    // A day that borrows its chants takes only the one its season sings: the Tract
+    // in Lent (from Septuagesima in 1962), the Alleluia otherwise. Without this it
+    // picks up both, e.g. the governing Sunday's Tract and a recent saint's Alleluia.
+    if (part === (day.season === "lent" ? "alleluia" : "tract")) return;
     const picked = pickPart(day, part);
     if (picked.entry) out.push({ part: part, label: partLabel(part), entry: picked.entry, from: picked.from });
   });
