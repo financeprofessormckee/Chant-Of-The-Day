@@ -1367,6 +1367,51 @@ window.INTROITS_1962 = {
     fullGabc: "(c4) EX(g)sul(g)tá(hj)bo(j) *() in(j) Je(jh)rú(i)sa(g)lem,(jhhg.) (;) et(ij) gau(kj)dé(k)bo(jjj) (,) in(hg~) pó(hj)pu(j)lo(iij) me(h_ghvGF)o :(f.) (:) et(gh~) non(hg) au(h)di(g)én(fgh)tur(h) in(hj) e(j)o(ih) ul(jjj)tra(hg..) (,) vox(gh) fle(ixhvGF'gwh!ivHG'h)tus(h_g) (,) et(gj~) vox(iij) cla(hk)mó(jkjj)ris.(ji..) (:) E(g)lé(gh)cti(gfh) me(hjggfg)i(g_[oh:h]f) (,) non(f) la(g)bo(hg)rá(gj)bunt(j) fru(jkjj)stra,(h!jj/khhg.) (;) ne(gh)que(h) ge(f)ne(hj)rá(jhi)bunt(g.) (,) in(g) con(e)tur(fg~)ba(gh)ti(g)ó(ef/g.f!gwhgh)ne :(hg..) (:) qui(g)a(gh) se(fg)men(g) be(g)ne(gh)di(h)ctó(hi)rum(g) Dó(h)mi(g)ni(h) est,(h!iwj.) (;) et(h) ne(gf)pó(gh)tes(h) e(hkj)ó(jjh!iw!jvIG'h)rum(g.) (,) cum(g) e(fhG'FgvFE)is.(e.) (::) T. P. Al(g)le(hg)lú(g!jjj){ia},(j_kJ//G.) (,) al(gh~)le(h!iw!jvIG)lú(g_[oh:h]e/fgF'E){ia}.(e.) (::) Ps. De(g)us(hj) áu(j)ri(j)bus(j) no(k)stris(j) au(j)dí(j)vi(ih)mus :(jjj) *(:) pa(ig)tres(hj) no(j)stri(j) nar(j)ra(j)vé(j)runt(j) o(j)pus,(j.) (,) quod(j) o(j)pe(j)rá(j)tus(j) es(j) in(j) di(j)é(jji)bus(hg) e(h')ó(i)rum.(gh..) (::) Gló(g)ri(hj)a(j) Pa(j)tri.(j) (::) E(j) u(jji) o(hg) u(h') a(i) e.(gh..) (::)",
     verse: { latin: "Deus áuribus nostris audívimus : patres nostri narravérunt opus, quod operátus es in diébus eórum.", translation: "We have heard, O God, with our ears: our fathers have declared to us, The work thou hast wrought in their days, and in the days of old.", gloriaPatri: true },
   },
+  "ignatius-antioch": {
+    title: "Mihi autem absit",
+    latin: "Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi : per quem mihi mundus crucifíxus est, et ego mundo.",
+    translation: "But God forbid that I should glory, save in the cross of our Lord Jesus Christ: by whom the world is crucified to me, and I to the world.",
+    mode: "Introit · St. Ignatius, Bishop and Martyr · Mode II",
+    reference: "Gal. 6:14",
+    gabc: "(f3) MI(e)hi(f) au(f)tem(hh) *(,) ab(ihi)sit(ihi_[oh:h]f) glo(hj)ri(ih)á(hg)ri,(e_[uh:l]f) (;) ni(fi)si(i) in(i) cru(kxi!jwkj)ce(ji__) (,) Dó(ij)mi(ih)ni(hv.gih) no(fge)stri(f.) (,) Je(f)su(hhi) Chri(fgF'E)sti,(e.) (:) per(h) quem(hhh) mi(f)hi(fi) mun(i)dus(h) cru(h)ci(hi)fí(i)xus(h) est,(hji.) (;) et(hihh) e(ef!hhi)go(h) mun(hjI~'H~)do.(hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::)",
+    source: "Graduale Romanum (GregoBase #178, Solesmes 1961, p. 426); per Divinum Officium, Sancti/02-01.txt [Introitus].",
+    blurb: {
+      text: "Mihi autem absit takes a single verse of Galatians, 6:14, and sings it whole, with nothing added or left out. St. Paul says there that the cross is his only boast. The Church gives the words to Ignatius, the bishop of Antioch who was condemned to the wild beasts and taken to Rome to die.",
+      source: "Gal. 6:14 (Douay-Rheims; Latin from the Clementine Vulgate); St. Jerome, De viris illustribus, ch. 16",
+    },
+    fullGabc: "(f3) MI(e)hi(f) au(f)tem(hh) *(,) ab(ihi)sit(ihi_[oh:h]f) glo(hj)ri(ih)á(hg)ri,(e_[uh:l]f) (;) ni(fi)si(i) in(i) cru(kxi!jwkj)ce(ji__) (,) Dó(ij)mi(ih)ni(hv.gih) no(fge)stri(f.) (,) Je(f)su(hhi) Chri(fgF'E)sti,(e.) (:) per(h) quem(hhh) mi(f)hi(fi) mun(i)dus(h) cru(h)ci(hi)fí(i)xus(h) est,(hji.) (;) et(hihh) e(ef!hhi)go(h) mun(hjI~'H~)do.(hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::) Ps. Me(e)mén(fe)to(eh) Dó(hg)mi(hi)ne(i) Da(hi)vid :(h.) *(:) et(hf) o(fh)mnis(h) man(h)su(h)e(h')tú(i)di(hf)nis(h) e(ge)jus.(fgf.) (::) Gló(e)ri(fe)a(eh) Pa(h)tri.(h) (::) E(h') u(i) o(hf) u(h) a(ge) e.(fgf.) (::)",
+    verse: { latin: "Meménto, Dómine, David : et omnis mansuetúdinis ejus.", translation: "A gradual canticle. O Lord, remember David, and all his meekness.", gloriaPatri: true },
+  },
+  "chair-peter": {
+    title: "Statuit ei Dominus",
+    latin: "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum : ut sit illi sacerdótii dígnitas in aetérnum.",
+    translation: "The Lord made a covenant of peace with him, and made him a prince: that the dignity of priesthood should be to him for ever.",
+    mode: "Introit · The Chair of St. Peter, Apostle · Mode I",
+    reference: "Ecclus. 45:30",
+    gabc: "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #456, Solesmes 1961, p. [3]); per Divinum Officium, Sancti/02-22.txt [Introitus] (@Commune/C2).",
+    blurb: {
+      text: "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity, fitting a text that was originally about Phinees and his descendants to any bishop. The surrounding verses, which praise Phinees for standing firm in the shameful fall of the people, stay off the page. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
+      source: "Ecclus. 45:30 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Jules Van Nuffel\" (rev. 1370427755)",
+    },
+    fullGabc: "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::) Ps. Me(f)mén(gh~)to(h) Dó(hj)mi(h)ne(h) Da(hg)vid :(gh..) *(:) et(gf) o(gh)mnis(h) man(h)su(h)e(h)tú(hjh)di(g')nis(f) e(fff)jus.(d.) (::) Gló(f)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(hjh) o(g') u(f) a(fff) e.(d.) (::)",
+    verse: { latin: "Meménto, Dómine, David : et omnis mansuetúdinis ejus.", translation: "A gradual canticle. O Lord, remember David, and all his meekness.", gloriaPatri: true },
+  },
+  "nicholas": {
+    title: "Statuit ei Dominus",
+    latin: "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum : ut sit illi sacerdótii dígnitas in aetérnum.",
+    translation: "The Lord made a covenant of peace with him, and made him a prince: that the dignity of priesthood should be to him for ever.",
+    mode: "Introit · St. Nicholas, Bishop and Confessor · Mode I",
+    reference: "Ecclus. 45:30",
+    gabc: "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #456, Solesmes 1961, p. [3]); per Divinum Officium, Sancti/12-06.txt [Introitus] (@Commune/C2).",
+    blurb: {
+      text: "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity, fitting a text that was originally about Phinees and his descendants to any bishop. The surrounding verses, which praise Phinees for standing firm in the shameful fall of the people, stay off the page. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
+      source: "Ecclus. 45:30 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Jules Van Nuffel\" (rev. 1370427755)",
+    },
+    fullGabc: "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::) Ps. Me(f)mén(gh~)to(h) Dó(hj)mi(h)ne(h) Da(hg)vid :(gh..) *(:) et(gf) o(gh)mnis(h) man(h)su(h)e(h)tú(hjh)di(g')nis(f) e(fff)jus.(d.) (::) Gló(f)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(hjh) o(g') u(f) a(fff) e.(d.) (::)",
+    verse: { latin: "Meménto, Dómine, David : et omnis mansuetúdinis ejus.", translation: "A gradual canticle. O Lord, remember David, and all his meekness.", gloriaPatri: true },
+  },
 };
 
 // Season anchors for the ferial fallback (mirrors data/introits.js).
