@@ -84,6 +84,21 @@ window.INTROITS = {
       source: "CPDL ChoralWiki, \"Suscepimus Deus (Lyon 1528) (Anonymous)\"; CPDL ChoralWiki, \"Suscepimus, Deus (Robert Hugill).\"",
     },
   },
+  "agatha": {
+    title: "Gaudeamus ... Agathae",
+    latin: "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Agathae Mártyris : de cujus passióne gaudent Angeli, et colláudant Fílium Dei.",
+    translation: "Let us all rejoice in the Lord, celebrating a feast day in honor of the Martyr Agatha: at whose passion the Angels rejoice, and give praise to the Son of God.",
+    mode: "Introit · St. Agatha, Virgin and Martyr · Mode I",
+    reference: "",
+    gabc: "(c4) GAU(c)DE(d)Á(ixdh'!iv)MUS(h.) *(,) o(hg~)mnes(hg) in(fg) Dó(gjh)mi(ixh.g!hwihi)no,(ih..) (;) di(h)em(fg~) fe(g)stum(gff) ce(dg)le(gff)brán(dg~)tes(gff) (,) sub(f) ho(g)nó(g./hjh)re(ghg.) A(f)ga(h)thae(gjj) Már(h)ty(h_[oh:h]i_[oh:h]h_[oh:h])ris :(h.) (:) de(fg) cu(fg)jus(f) pas(f)si(g)ó(g./hjh)ne(ghg.) (,) gau(fg)dent(f) An(fg/hgh)ge(gvFE'fwgfg)li,(gf..) (;) et(f) col(g)láu(g./hjH~G~)dant(h_g) (,) Fí(fge)li(f)um(fg/hfgvFE) De(d!ewfef)i.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #1183, Solesmes 1961, p. 436); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 545.",
+    fullGabc: "(c4) GAU(c)DE(d)Á(ixdh'!iv)MUS(h.) *(,) o(hg~)mnes(hg) in(fg) Dó(gjh)mi(ixh.g!hwihi)no,(ih..) (;) di(h)em(fg~) fe(g)stum(gff) ce(dg)le(gff)brán(dg~)tes(gff) (,) sub(f) ho(g)nó(g./hjh)re(ghg.) A(f)ga(h)thae(gjj) Már(h)ty(h_[oh:h]i_[oh:h]h_[oh:h])ris :(h.) (:) de(fg) cu(fg)jus(f) pas(f)si(g)ó(g./hjh)ne(ghg.) (,) gau(fg)dent(f) An(fg/hgh)ge(gvFE'fwgfg)li,(gf..) (;) et(f) col(g)láu(g./hjH~G~)dant(h_g) (,) Fí(fge)li(f)um(fg/hfgvFE) De(d!ewfef)i.(e[ll:1]d..) (::) Ps. E(f)ru(gh)ctá(h)vit(h) cor(h) me(h)um(h) ver(hj)bum(h) bo(hg)num :(gh..) *(:) di(gf)co(gh) e(h)go(h) ó(h)pe(h)ra(hjh) me(g')a(f) Re(fff)gi.(d.) (::) Gló(f)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(hjh) o(g') u(f) a(fff) e.(dc/df..) (::)",
+    verse: { latin: "Eructávit cor meum verbum bonum : dico ego ópera mea Regi.", translation: "My heart has uttered a good word: I speak my works to the king.", gloriaPatri: true },
+    blurb: {
+      text: "Many feasts share this Introit, with the name of the saint changed, and St. Agatha's was apparently the first to have it. All Saints' Day and the Nativity of Mary sing the same melody in this app. Here the angels rejoice at her passion, meaning her martyrdom.",
+      source: "chantblog, \"The Introit for the Solemnity of All Saints: Gaudeamus Omnes.\"",
+    },
+  },
   "visitation": {
     title: "Salve sancta Parens",
     latin: "Salve sancta Parens, eníxa puérpera Regem, qui caelum terrámque regit in saécula saeculórum.",

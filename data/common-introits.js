@@ -26,6 +26,9 @@ window.COMMON_CATEGORIES = [
   { key: "common-martyr-3", label: "Common of a Martyr (Laetabitur)", group: "Martyrs" },
   { key: "common-martyr-bishop", label: "Common of a Martyr Bishop (Sacerdotes Dei)", group: "Martyrs" },
   { key: "common-pope", label: "Common of a Pope (Si diligis me)", group: "Confessors & Doctors" },
+  { key: "common-martyr-bishop-2", label: "Common of a Martyr Bishop (Statuit)", group: "Martyrs" },
+  { key: "common-several-martyrs-2", label: "Common of Several Martyrs (Intret)", group: "Martyrs" },
+  { key: "common-several-martyrs-3", label: "Common of Several Martyrs (Salus autem)", group: "Martyrs" },
 ];
 
 
@@ -223,6 +226,45 @@ window.COMMON_INTROITS = {
     blurb: {
       text: "Si diligis me compresses three verses of John 21 into a single sentence. In the full exchange, Jesus asks Peter, the first Pope, three times whether he loves him and three times commands him to tend the flock. This Introit takes the opening address from verse 15, then joins the two distinct commands, \"pasce agnos meos\" and \"pasce oves meas.\" The Mass built around it continues the theme: its Epistle from 1 Peter 5 opens with \"páscite qui in vobis est gregem Dei,\" and its Gospel is Matthew 16, the scene where Jesus promises Peter the keys of the kingdom.",
       source: "John 21:15-17 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
+    },
+  },
+  "common-martyr-bishop-2": {
+    title: "Statuit ei Dominus",
+    latin: "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum : ut sit illi sacerdótii dígnitas in aetérnum.",
+    translation: "The Lord made a covenant of peace with him, and made him a prince: that the dignity of priesthood should be to him for ever.",
+    mode: "Introit · Common of a Martyr Bishop · Mode I",
+    reference: "Ecclus. 45:30",
+    gabc: "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #456, Solesmes 1961, p. [3]); per Divinum Officium, Commune/C2.txt [Introitus].",
+    blurb: {
+      text: "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity. Doing so allows a text that was originally about Phinees and his descendants to speak of any bishop. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
+      source: "Ecclus. 45:30 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Jules Van Nuffel\" (rev. 1370427755)",
+    },
+  },
+  "common-several-martyrs-2": {
+    title: "Intret in conspectu",
+    latin: "Intret in conspéctu tuo, Dómine, gémitus compeditórum : redde vicínis nostris séptuplum in sinu eórum : víndica sánguinem Sanctórum tuórum, qui effúsus est.",
+    translation: "Let the sighing of the prisoners come in before you, O Lord: render to our neighbors sevenfold in their bosom: revenge the blood of your Saints which has been shed.",
+    mode: "Introit · Common of Several Martyrs · Mode IV",
+    reference: "Ps. 79:11-12, 10",
+    gabc: "(c4) IN(f)tret(fff/ded) (,) * in(f) con(gh)spé(h)ctu(g) tu(gh/ji)o,(ih) Dó(jjj)mi(h)ne,(ghg.) (;) gé(gih)mi(g)tus(gff) com(dg)pe(gh)di(fe)tó(egF'E)rum,(e.) (:) red(ge)de(fg) vi(g)cí(g)nis(gh) no(h)stris(h.) sé(hjI'H)ptu(g.f!gwhgh)plum(hg..) (,) in(g) si(gh/ji)nu(ih) e(jjj)ó(hiH'Gh)rum :(hg..) (:) vín(h)di(g)ca(e) sán(g)gui(f)nem(fff) (,) san(fd~)ctó(fv.fff)rum(d!ewf) tu(d)ó(g_[oh:h]e/fff)rum,(e_[oh:h][ll:1]d_[oh:h]) (,) qui(d!f'h) ef(hg)fú(ghG'E)sus(fgF'E) est.(e.) (::)",
+    source: "Graduale Romanum (GregoBase #261, Solesmes 1961, p. [21]); per Divinum Officium, Commune/C3.txt [Introitus].",
+    blurb: {
+      text: "Intret in conspectu draws its text from three verses of Psalm 79, trimming and adjusting as it goes. The second half of verse 11 and the closing phrase of verse 12 are dropped. Most notably, the final clause borrows from verse 10, where the psalm reads \"ultio sanguinis servorum tuorum qui effusus est,\" but the compiler replaces \"servorum\" with \"Sanctórum,\" moving the word from servants to Saints and sharpening the text's fit for a feast of martyrs.",
+      source: "Ps. 79:11-12, 10 (Vulgate numbering Ps. 78:11-12, 10) (Douay-Rheims; Latin from the Clementine Vulgate)",
+    },
+  },
+  "common-several-martyrs-3": {
+    title: "Salus autem justorum",
+    latin: "Salus autem justórum a Dómino : et protéctor eórum est in témpore tribulatiónis.",
+    translation: "But the salvation of the just is from the Lord: and he is their protector in the time of trouble.",
+    mode: "Introit · Common of Several Martyrs · Mode I",
+    reference: "Ps. 37:39",
+    gabc: "(c4) SA(h)lus(f') au(g)tem(d.) *() ju(dcd)stó(fd/fffg)rum(f.) (;) a(fh) Dó(jhhgjvIH)mi(h_[oh:h]i_[oh:h]h_[oh:h])no :(h.) (:) et(h) pro(j)té(jk)ctor(klk) e(j)ó(jkJH'i)rum(h) est(h.) (;) in(hf~) tém(gh)po(h)re(hghvGFD'ewf.) (,) tri(d!fff)bu(fd)la(fe)ti(fge/f_e)ó(de!fvED'e)nis.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #737, Solesmes 1961, p. [28]); per Divinum Officium, Commune/C3b.txt [Introitus].",
+    blurb: {
+      text: "Salus autem comes from the end of Psalm 37, which tells the just not to envy people who do wrong and prosper. The chant takes verse 39 almost unchanged, adding only the word \"est.\"",
+      source: "Ps. 37:1, 39 (Vulgate numbering Ps. 36:1, 39) (Douay-Rheims; Latin from the Clementine Vulgate)",
     },
   },
   "common-martyr-paschal": {

@@ -191,6 +191,60 @@ window.PROPERS = {
       },
     },
   },
+  "agatha": {
+    gradual: {
+      title: "Adjuvabit eam",
+      latin: "Adjuvábit eam Deus vultu suo : Deus in médio ejus, non commovébitur. ℣. Flúminis ímpetus laetíficat civitátem Dei : sanctificávit tabernáculum suum Altíssimus.",
+      translation: "God will help her with his countenance: God is in the midst of her, she shall not be moved. ℣. The stream of the river makes the city of God joyful: the Most High has sanctified his own tabernacle.",
+      mode: "Gradual · St. Agatha, Virgin and Martyr · Mode V",
+      reference: "Ps. 46:6, 5",
+      gabc: "(c3) AD(d)ju(fh)vá(hv.hh//hhh)bit(f.) *(,) e(f!hgh)am(g) De(fhG'E)us(ef//e!hhhf/hf/!f/ded.) (;) vul(f_d/ef!gwh/ih~)tu(hi/kkh/ihh/fgf.) (,) su(hhghihhg/h'/ihhg/h'/ihhggfg)o :(gf..) (:) De(fh/ih)us(hg/ijIH./!ghGF.) (,) in(fh) mé(hh//fh/ihi)di(ig/hf)o(f) e(gxfv.ef!hvFEfhF'ED'ewf!gvF~E~)jus,(fe..) (:) non(df//eh/ih) com(hhh)mo(fhg)vé(hhhf//hef)bi(de)tur.(def!hv.ijHF.1) (,) (gxhhvF'EfgED'ewfe/fhff/ded.) (::) ℣. Flú(hh/ihh'hh//ihh'hh_fhv.ijIH.jlihvGEfv.hfh./ghF'De_[oh:h][ll:1]d/e_[oh:h][ll:1]d)(,)(df!hv.ijh)mi(igh)nis(h.) ím(ih/i!kkh/ihi)pe(i)tus(jihh/fgf.) (;) lae(f)tí(hi/k.i!jw!kl)fi(lkkvJ'IH)cat(iih.0) (,) ci(f)vi(h)tá(hhhvGE'f!hhgxih/!hvG'FEfg)tem(f.) (,) De(gxgg//gghvG'FE'fw!gvF'ED'e)i :(e[ll:1]d..) (:) san(f)cti(d)fi(fh)cá(hv.fh/iih/ii)(,)(fh/i!kkkh//klk/!kvI'Hh'hf/hhhi)vit(h.) (;) ta(h)ber(h)ná(hiH'GE)(,)(ffe/ff//eh/ihi)cu(ig/hf)lum,(f.) (`) su(fhF'E)um(f!hhhf//hhhvGF'hee[ll:1]d.0) (;) * Al(de'f~)tís(fhGF')si(i)mus.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
+      source: "Graduale Romanum (GregoBase #1373, Solesmes 1961, p. [56]); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 526.",
+      blurb: {
+        text: "Adjuvabit eam comes from Psalm 46, where \"her\" is the city of God. Sung on this feast, the words also fit St. Agatha. The psalm says that God will help the city \"in the morning early,\" and the chant says \"with his countenance.\"",
+        source: "Ps. 46:5-6 (Vulgate numbering Ps. 45:5-6) (Douay-Rheims; Latin from the Clementine Vulgate)",
+      },
+    },
+    alleluia: {
+      title: "Loquebar Domine",
+      latin: "Allelúia. ℣. Loquébar, Dómine, de testimóniis tuis in conspéctu regum, et non confundébar.",
+      translation: "Alleluia. ℣. I spoke, O Lord, of your testimonies before kings: and I was not ashamed.",
+      mode: "Alleluia · St. Agatha, Virgin and Martyr · Mode II",
+      reference: "Ps. 119:46",
+      gabc: "(f3) AL(fe)le(c)lú(ef//e!hhhvGF'gwhf~){ia}.(f.) *(;) ij.(fg!hi/hijjh//jijIH'GF.) (,) (e!hhhvGF'gwhf.1) (::) ℣. Lo(f)qué(fvEC)bar,(ef) Dó(e.f!gwh)mi(hhhvGF)ne,(f.) (;) de(f) te(g)sti(h)mó(i)ni(hij)is(j_h//jijIH'GF.) tu(e.f!gwhf)is(f.) (;) in(f) con(g)spé(h)ctu(i) re(iv.hihh//fhGF'Ef.)(,)(fgh!iv.hihh//fhGF'Ef.)(,)(e!hhhvGF'gwhf)gum,(f.) (:) * et(f) non(f) con(fe)fun(c)dé(ef//e!hhhvGF'gwhf)bar.(f.) (;) (fg!hi/hijjh//jijIH'GF.) (,) (e!hhhvGF'gwhf.1) (::)",
+      source: "Graduale Romanum (GregoBase #642, Solesmes 1961, p. 437); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 528.",
+      blurb: {
+        text: "Loquebar Domine sings one verse of Psalm 119, about speaking of God's law before kings without shame. The chant adds \"Domine,\" \"O Lord,\" which the psalm verse does not have. According to her legend, St. Agatha held to her faith before Quintianus, who had her tortured.",
+        source: "Ps. 119:46 (Vulgate numbering Ps. 118:46) (Douay-Rheims; Latin from the Clementine Vulgate); Catholic Encyclopedia, \"St. Agatha.\"",
+      },
+    },
+    offertory: {
+      title: "Afferentur post eam",
+      latin: "Afferéntur regi vírgines post eam : próximae ejus afferéntur tibi.",
+      translation: "After her shall virgins be brought to the king: her neighbors shall be brought to you.",
+      mode: "Offertory · St. Agatha, Virgin and Martyr · Mode I",
+      reference: "Ps. 45:15",
+      gabc: "(c4) AF(c)fe(d)rén(f)tur(fff/ded.) ()* re(fg)gi(fe/fggf.0) (;) vír(fgffe)gi(de!fvED'e)nes(e[ll:1]d..) (`) post(dg) e(gf)am :(f.) (:) pró(hf/gh!jjh)xi(g)mae(fggf) e(d!ew!fvED)jus(dc/ded.) (;) af(c)fe(d)rén(ffd//fgf/ge/fgd)tur(dV!cd~) ti(d)bi.(dc/d!fffc//fvED'ewfd.1) (::)",
+      source: "Graduale Romanum (GregoBase #768, Solesmes 1961, p. 437); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 505.",
+      blurb: {
+        text: "Afferentur post eam sings half a verse from Psalm 45, a wedding song for a king. The bride goes first and other virgins follow her to the king. The Vulgate psalm has \"Adducentur\" as its first word here, where the chant has \"Afferentur.\"",
+        source: "Ps. 45:15 (Vulgate numbering Ps. 44:15) (Douay-Rheims; Latin from the Clementine Vulgate)",
+      },
+    },
+    communion: {
+      title: "Feci judicium",
+      latin: "Feci judícium et justítiam, Dómine, non calumniéntur mihi supérbi : ad ómnia mandáta tua dirigébar, omnem viam iniquitátis ódio hábui.",
+      translation: "I have done judgment and justice, O Lord, let not the proud calumniate me: I was directed to all your commandments, I have hated every way of iniquity.",
+      mode: "Communion · St. Agatha, Virgin and Martyr · Mode IV",
+      reference: "Ps. 119:121, 122, 128",
+      gabc: "(c4) FE(g)ci(f) ju(e)dí(ghgh)ci(fg)um(g_[oh:h]e_[oh:h]) *(,) et(gef) ju(e[ll:1]d)stí(f)ti(f)am,(ef!hvGFghg') Dó(e)mi(egff)ne,(fe..) (:) non(h) ca(h)lu(h)mni(gf)én(gh)tur(h') mi(h)hi(g') su(f)pér(gh)bi :(g.) (;) ad(e) ó(gef)mni(dc)a(c) man(e)dá(gfg)ta(fgF'D) tu(f!gwhgh)a(h_g) (,) di(gef)ri(e[ll:1]d)gé(fgef)bar,(e[ll:1]d..) (:) o(dh)mnem(h) vi(ixhih)am(g) in(g)i(ghg)qui(f)tá(fgf)tis(f.) (,) ó(eef)di(dc)o(d!ewf) há(e)bu(egff)i.(fe..) (::)",
+      source: "Graduale Romanum (GregoBase #844, Solesmes 1961, p. [59]); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 529.",
+      blurb: {
+        text: "Feci judicium takes its words from three verses of Psalm 119, the long psalm about God's law. It joins verse 121, the end of verse 122 and verse 128, and leaves out the lines between them.",
+        source: "Ps. 119:121-128 (Vulgate numbering Ps. 118:121-128) (Douay-Rheims; Latin from the Clementine Vulgate)",
+      },
+    },
+  },
   "visitation": {
     gradual: {
       title: "Benedicta et venerabilis",
@@ -2550,6 +2604,19 @@ window.PROPERS = {
         source: "Ecclus. 45:9 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
+    tract: {
+      title: "Beatus vir qui timet",
+      latin: "Beátus vir, qui timet Dóminum : in mandátis ejus cupit nimis. ℣. Potens in terra erit semen ejus : generátio rectórum benedicétur. ℣. Glória et divítiae in domo ejus : et justítia ejus manet in saéculum saéculi.",
+      translation: "Blessed is the man who fears the Lord: he delights exceedingly in his commandments. ℣. His seed shall be mighty upon earth: the generation of the righteous shall be blessed. ℣. Glory and wealth shall be in his house: and his justice remains for ever and ever.",
+      mode: "Tract · Saint Joseph, Spouse of the Blessed Virgin Mary · Mode VIII",
+      reference: "Ps. 112:1-3",
+      gabc: "(c4) BE(g)á(g/hih)tus(g/hhg) vir,(g.) (,) * qui(gjj) ti(j_k)met(hvGF'ghhg.) (,) Dó(h!jij)mi(hj)num :(jjjkhhg/hg/jjh/jggf.0) (:) in(f!h'j) man(igh)dá(gfg)tis(gh/jij) (`) e(j.h!iwj)jus(jjjvIHivHGhg..) (;) cu(ixfh/ih/ig)pit(j.) ni(jv.ijg.ixjjvH'GhiGF.)(,)(iyh./jh/ig)mis.(g/hhg.) (::) ℣. Pot(g!hwi'!jv)ens(j) in(j) ter(j)ra(j) e(ij)rit(j.) (,) se(j)men(j) e(j_kJ'//Gh_g/h!iw!jvIHijh)jus :(hg..) (:) ge(f!h'j)ne(igh)rá(gf/gh)ti(g)o(g.) (`) re(gh/jij)ctó(j.h!iwj)rum(jjjvIHivHGhg..) (;) be(h_g/h!iwj)ne(ghG'F)di(f!h'j)cé(j)tur.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Gló(g!hwi'!jv)ri(j)a(j) et(j) di(j)ví(ij)ti(j)ae(j.) (,) in(j) do(j)mo(j) e(j_kJ'//Gh_g/h!iw!jvIHijh)jus :(hg..) (:) et(f!h'j) ju(igh)stí(gf/gh)ti(g)a(gh/jij) (`) e(j.h!iwj)jus(jjjvIHivHGhg..) (;) ma(h_g/h!iwj)net(g_[uh:l]h) (,) * in(f) saé(f.0h!iw!jk)cu(j)lum(j) saé(j)cu(j)li.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+      source: "Graduale Romanum (GregoBase #7670, Solesmes 1961, p. [8]); assigned in Graduale Romanum 1974, p. 552, sung at p. 481.",
+      blurb: {
+        text: "Beatus vir qui timet sings the first three verses of Psalm 112. The Vulgate psalm says that the man who fears the Lord \"volet nimis\" in his commandments, while the chant has \"cupit nimis.\" Both verbs describe wanting something greatly.",
+        source: "Ps. 112:1-3 (Vulgate numbering Ps. 111:1-3) (Douay-Rheims; Latin from the Clementine Vulgate)",
+      },
+    },
     offertory: {
       title: "Veritas mea",
       latin: "Véritas mea, et misericórdia mea cum ipso : et in nómine meo exaltábitur cornu ejus.",
@@ -2602,6 +2669,19 @@ window.PROPERS = {
       blurb: {
         text: "Gabriel's greeting to Mary, drawn from Luke 1:28, forms the whole of this Alleluia verse. The chant stops exactly there. The verses that follow in Luke show Mary troubled by the salutation and Gabriel reassuring her, \"Fear not, Mary, for thou hast found grace with God,\" but the Alleluia holds only the greeting itself, suspending the moment of address before any reply.",
         source: "Luke 1:28 (Douay-Rheims; Latin from the Clementine Vulgate)",
+      },
+    },
+    tract: {
+      title: "Audi filia et vide",
+      latin: "Audi fília, et vide, et inclína aurem tuam : quia concupívit rex spéciem tuam. ℣. Vultum tuum deprecabúntur omnes dívites plebis : fíliae regum in honóre tuo. ℣. Adducéntur regi vírgines post eam : próximae ejus afferéntur tibi. ℣. Adducéntur in laetítia et exsultatióne : adducéntur in templum regis.",
+      translation: "Hearken, O daughter, and see, and incline your ear: for the king has desired your beauty. ℣. All the rich among the people shall entreat your countenance: the daughters of kings are in your honor. ℣. After her shall virgins be brought to the king: her neighbors shall be brought to you. ℣. They shall be brought with gladness and rejoicing: they shall be brought into the temple of the king.",
+      mode: "Tract · The Annunciation of the Lord · Mode II",
+      reference: "Ps. 45:10-13, 15-16",
+      gabc: "(f3) AU(f)di(efE'C) fí(efef)li(gf)a,(f.) *(,) et(ef/hgh) vi(ghG'F)de,(e!fwgf//ghghvGFgf..) (;) et(e) in(fe~)clí(eh)na(h) au(h)rem(hgg) tu(fe)am :(ef/gf/ggf/gh/iffe.) (:) qui(e)a(e) con(gh)cu(f)pí(f)vit(f_e/f!gwh'!iv) rex(hg/hiih.0) (;) spé(ef)ci(eh)em(g/hih) tu(hvGF')am.(f/ggf.0) (::) ℣. Vul(e)tum(f) tu(fh)um(hh//hhh) de(f)pre(f)ca(hg)bún(h)tur(f.) (,) o(f!hh//hhh)mnes(fe/ggf/gh/iffe.) (,) dí(gh'i)vi(hg)tes(fg) ple(f)bis :(fe/ggf/gh/iffe.) (:) fí(gh)li(f)ae(f) re(f_e/f!gwh'!iv)gum(hg/hiih.0) (;) in(ef) ho(ef)nó(eh)re(g/hih) tu(hvGF')o.(f/ggf.0) (::) ℣. Ad(fhg)du(h)cén(i_j_i_2/j_i/j_f)tur(f.) (,) re(h)gi(hi!jvIH'GhvGFgf..) (;) vír(f)gi(hg)nes(hf) post(f) e(f!hh//hhh)am :(fe/ggf/gh/iffe.) (:) pró(gh)xi(f)mae(f) e(f_e/f!gwh'!iv)jus(hg/hiih.0) (;) af(ef)fe(ef)rén(eh)tur(g/hih) ti(hvGF')bi.(f/ggf.0) (::) ℣. Ad(e)du(f)cén(hi)tur(f.) in(e) lae(f)tí(hi)ti(hghvGF'g)a(gf..) (;) et(f) ex(f)sul(hg~)ta(hf)ti(f)ó(f!hh//hhh)ne :(fe/ggf/gh/iffe.) (:) ad(gh~)du(f)cén(f_e/f!gwh'!iv)tur(kxhgi.jkiih.0) (;) in(h/ihhe) tem(fgf)plum(g.) *() re(i_[oh:h]hivHFg.)(,)(h!jijH'GF)gis.(fe/f!hh/ijI'Gh.) (,) (gh!jvIH'hvGFggf.0) (::)",
+      source: "Graduale Romanum (GregoBase #738, Solesmes 1961, p. [62]); assigned in Graduale Romanum 1974, p. 553, sung at p. 417.",
+      blurb: {
+        text: "Audi filia takes its lines from the second half of Psalm 45, a wedding song for a king, but not in the psalm's order. The words about the daughters of kings come from verse 10 and are sung after the rich seek the bride's favor in verse 13.",
+        source: "Ps. 45:2, 10-13, 15-16 (Vulgate numbering Ps. 44) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
     offertory: {

@@ -1013,6 +1013,21 @@ window.INTROITS_1962 = {
       source: "CPDL ChoralWiki, \"Suscepimus Deus (Lyon 1528) (Anonymous)\"; CPDL ChoralWiki, \"Suscepimus, Deus (Robert Hugill).\"",
     },
   },
+  "agatha": {
+    title: "Gaudeamus ... Agathae",
+    latin: "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Agathae Mártyris : de cujus passióne gaudent Angeli, et colláudant Fílium Dei.",
+    translation: "Let us all rejoice in the Lord, celebrating a feast day in honor of the Martyr Agatha: at whose passion the Angels rejoice, and give praise to the Son of God.",
+    mode: "Introit · St. Agatha, Virgin and Martyr · Mode I",
+    reference: "",
+    gabc: "(c4) GAU(c)DE(d)Á(ixdh'!iv)MUS(h.) *(,) o(hg~)mnes(hg) in(fg) Dó(gjh)mi(ixh.g!hwihi)no,(ih..) (;) di(h)em(fg~) fe(g)stum(gff) ce(dg)le(gff)brán(dg~)tes(gff) (,) sub(f) ho(g)nó(g./hjh)re(ghg.) A(f)ga(h)thae(gjj) Már(h)ty(h_[oh:h]i_[oh:h]h_[oh:h])ris :(h.) (:) de(fg) cu(fg)jus(f) pas(f)si(g)ó(g./hjh)ne(ghg.) (,) gau(fg)dent(f) An(fg/hgh)ge(gvFE'fwgfg)li,(gf..) (;) et(f) col(g)láu(g./hjH~G~)dant(h_g) (,) Fí(fge)li(f)um(fg/hfgvFE) De(d!ewfef)i.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #1183, Solesmes 1961, p. 436); per Divinum Officium, Sancti/02-05.txt.",
+    fullGabc: "(c4) GAU(c)DE(d)Á(ixdh'!iv)MUS(h.) *(,) o(hg~)mnes(hg) in(fg) Dó(gjh)mi(ixh.g!hwihi)no,(ih..) (;) di(h)em(fg~) fe(g)stum(gff) ce(dg)le(gff)brán(dg~)tes(gff) (,) sub(f) ho(g)nó(g./hjh)re(ghg.) A(f)ga(h)thae(gjj) Már(h)ty(h_[oh:h]i_[oh:h]h_[oh:h])ris :(h.) (:) de(fg) cu(fg)jus(f) pas(f)si(g)ó(g./hjh)ne(ghg.) (,) gau(fg)dent(f) An(fg/hgh)ge(gvFE'fwgfg)li,(gf..) (;) et(f) col(g)láu(g./hjH~G~)dant(h_g) (,) Fí(fge)li(f)um(fg/hfgvFE) De(d!ewfef)i.(e[ll:1]d..) (::) Ps. E(f)ru(gh)ctá(h)vit(h) cor(h) me(h)um(h) ver(hj)bum(h) bo(hg)num :(gh..) *(:) di(gf)co(gh) e(h)go(h) ó(h)pe(h)ra(hjh) me(g')a(f) Re(fff)gi.(d.) (::) Gló(f)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(hjh) o(g') u(f) a(fff) e.(dc/df..) (::)",
+    verse: { latin: "Eructávit cor meum verbum bonum : dico ego ópera mea Regi.", translation: "My heart has uttered a good word: I speak my works to the king.", gloriaPatri: true },
+    blurb: {
+      text: "Many feasts share this Introit, with the name of the saint changed, and St. Agatha's was apparently the first to have it. All Saints' Day and the Nativity of Mary sing the same melody in this app. Here the angels rejoice at her passion, meaning her martyrdom.",
+      source: "chantblog, \"The Introit for the Solemnity of All Saints: Gaudeamus Omnes.\"",
+    },
+  },
   "visitation": {
     title: "Salve sancta Parens",
     latin: "Salve sancta Parens, eníxa puérpera Regem, qui caelum terrámque regit in saécula saeculórum.",
@@ -1057,6 +1072,21 @@ window.INTROITS_1962 = {
     },
     fullGabc: "(c4) IN(f)tret(fff/ded) (,) * in(f) con(gh)spé(h)ctu(g) tu(gh/ji)o,(ih) Dó(jjj)mi(h)ne,(ghg.) (;) gé(gih)mi(g)tus(gff) com(dg)pe(gh)di(fe)tó(egF'E)rum,(e.) (:) red(ge)de(fg) vi(g)cí(g)nis(gh) no(h)stris(h.) sé(hjI'H)ptu(g.f!gwhgh)plum(hg..) (,) in(g) si(gh/ji)nu(ih) e(jjj)ó(hiH'Gh)rum :(hg..) (:) vín(h)di(g)ca(e) sán(g)gui(f)nem(fff) (,) san(fd~)ctó(fv.fff)rum(d!ewf) tu(d)ó(g_[oh:h]e/fff)rum,(e_[oh:h][ll:1]d_[oh:h]) (,) qui(d!f'h) ef(hg)fú(ghG'E)sus(fgF'E) est.(e.) (::) Ps. De(hg)us(gh) ve(h)né(h)runt(h) gen(h)tes(h) in(h) hae(h)re(h)di(hg)tá(gi)tem(i) tu(hi)am,(h.) (:) * pol(hg)lu(gh)é(h)runt(h) tem(h)plum(h) san(h)ctum(h) tu(h)um :(h.) (,) po(h)su(h)é(h)runt(h) Je(h)rú(h)sa(h)lem(h) in(h) po(h)mó(h)rum(h) cu(gf)stó(gh)di(g)am.(e.) (::) Gló(hg)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(h) o(gf) u(gh) a(g) e.(e.) (::)",
     verse: { latin: "Deus venérunt gentes in haereditátem tuam, polluérunt templum sanctum tuum : posuérunt Jerúsalem in pomórum custódiam.", translation: "A psalm for Asaph. O God, the heathens are come into thy inheritance, they have defiled thy holy temple: they have made Jerusalem as a place to keep fruit.", gloriaPatri: true },
+  },
+  "clement-i": {
+    title: "Dicit Dominus: Sermones mei",
+    latin: "Dicit Dóminus : Sermónes mei, quos dedi in os tuum, non defícient de ore tuo : adest enim nomen tuum, et múnera tua accépta erunt super altáre meum.",
+    translation: "The Lord says: My words, which I have put in your mouth, shall not fail from your mouth: for your name is present, and your gifts shall be accepted upon my altar.",
+    mode: "Introit · St. Clement I, Pope and Martyr · Mode I",
+    reference: "Isa. 59:21, 56:7",
+    gabc: "(c4) DI(dh)cit(h) Dó(ixhiHG')mi(hggfg)nus :(fg..) *(,) Ser(df~)mó(f)nes(fff) me(f)i,(ff//fff) (,) quos(c) de(d)di(e) in(f) os(g_[oh:h]e) tu(gf/gffvEC)um,(d.) (;) non(ff) de(f_d)fí(ff)ci(f!gwhg)ent(gff) (,) de(d_c) o(d!ewfe/f_g)re(f_d) tu(de!fvED'e)o :(e[ll:1]d..) (:) ad(e.f!gwh)est(ghg/hffd) e(e/fhg)nim(f_e) (,) no(fd/fff)men(df) tu(c!ew!fvED)um,(ee[ll:1]d.0) (:) et(df) mú(ef!gh)ne(g)ra(g) tu(gh)a(g.) (,) ac(gd)cé(fe)pta(f) e(fg!hvGFE'fwgfg)runt(fg..) (;) su(c)per(d) al(f)tá(fhg)re(gv.ffd//fgffe) me(de!fvED'e)um.(e[ll:1]d..) (::)",
+    source: "Graduale Romanum (GregoBase #409, Solesmes 1961, p. 656); per Divinum Officium, Sancti/11-23.txt [Introitus].",
+    fullGabc: "(c4) DI(dh)cit(h) Dó(ixhiHG')mi(hggfg)nus :(fg..) *(,) Ser(df~)mó(f)nes(fff) me(f)i,(ff//fff) (,) quos(c) de(d)di(e) in(f) os(g_[oh:h]e) tu(gf/gffvEC)um,(d.) (;) non(ff) de(f_d)fí(ff)ci(f!gwhg)ent(gff) (,) de(d_c) o(d!ewfe/f_g)re(f_d) tu(de!fvED'e)o :(e[ll:1]d..) (:) ad(e.f!gwh)est(ghg/hffd) e(e/fhg)nim(f_e) (,) no(fd/fff)men(df) tu(c!ew!fvED)um,(ee[ll:1]d.0) (:) et(df) mú(ef!gh)ne(g)ra(g) tu(gh)a(g.) (,) ac(gd)cé(fe)pta(f) e(fg!hvGFE'fwgfg)runt(fg..) (;) su(c)per(d) al(f)tá(fhg)re(gv.ffd//fgffe) me(de!fvED'e)um.(e[ll:1]d..) (::) Ps. Be(f)á(gh)tus(h) vir(h) qui(h) ti(hj)met(h) Dó(h)mi(hg)num :(gh..) *(:) in(gf~) man(gh)dá(h)tis(h) e(h)jus(hjh) vo(g')let(f) ni(fff)mis.(d.) (::) Gló(f)ri(gh)a(h) Pa(h)tri.(h) (::) E(h) u(hjh) o(g') u(f) a(fff) e.(d.) (::)",
+    verse: { latin: "Beátus vir qui timet Dóminum : in mandátis ejus volet nimis.", translation: "Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments.", gloriaPatri: true },
+    blurb: {
+      text: "Dicit Dominus joins two promises from Isaiah, that God's words will not leave his servant's mouth and that offerings will be accepted on his altar. The line between them, \"adest enim nomen tuum,\" is not in either verse.",
+      source: "Isa. 56:7, 59:21 (Douay-Rheims; Latin from the Clementine Vulgate)",
+    },
   },
   "seven-founders": {
     title: "Justi decantaverunt",
