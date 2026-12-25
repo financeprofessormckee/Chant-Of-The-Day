@@ -121,7 +121,7 @@
     "12-21": { key: "thomas-apostle", title: "St. Thomas, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Thomas_the_Apostle" },
     "12-26": { key: "stephen", title: "St. Stephen, the First Martyr", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Stephen" },
     "12-27": { key: "john-evangelist", title: "St. John, Apostle and Evangelist", rank: "Duplex II classis", color: "white", link: "https://en.wikipedia.org/wiki/John_the_Evangelist" },
-    "12-28": { key: "holy-innocents", title: "The Holy Innocents, Martyrs", rank: "Duplex II classis", color: "violet", link: "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents" }
+    "12-28": { key: "holy-innocents", title: "The Holy Innocents, Martyrs", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Massacre_of_the_Innocents" }
   };
   function monthDay(date) { return (date.getUTCMonth() + 1) + "-" + date.getUTCDate(); }
 
@@ -175,7 +175,8 @@
   // data/common-introits.js / data/common-propers.js), same mechanism as
   // calendar.js's LESSER table (calendar.js:172-197). Gated by `!isSun`
   // everywhere checked: a 1962 simplex/semiduplex/duplex feast never outranks a
-  // Sunday Mass in this simplified model.
+  // Sunday Mass in this simplified model. St. Anacletus (July 13) is absent because
+  // the 1960 reform dropped him (Acta Apostolicae Sedis 52, 1960, p. 707 no. 8f).
   var LESSER_1962 = {
     "1-14": { key: "common-confessor-doctor", orationsKey: "hilary", title: "St. Hilary, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Hilary_of_Poitiers" },
     "1-16": { key: "common-pope", orationsKey: "marcellus", title: "St. Marcellus, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Marcellus_I" },
@@ -221,7 +222,6 @@
     "6-19": { key: "common-virgin-not-martyr", orationsKey: "juliana-falconieri", title: "St. Juliana Falconieri, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Juliana_Falconieri" },
     "6-20": { key: "common-pope", orationsKey: "silverius", title: "St. Silverius, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Silverius" },
     "7-11": { key: "common-pope", orationsKey: "pius-i", title: "St. Pius I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Pius_I" },
-    "7-13": { key: "common-pope", orationsKey: "anacletus", title: "St. Anacletus, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Anacletus" },
     "7-19": { key: "common-confessor-2", orationsKey: "vincent-de-paul", title: "St. Vincent de Paul, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Vincent_de_Paul" },
     "7-29": { key: "common-virgin-not-martyr", orationsKey: "martha", title: "St. Martha, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Martha" },
     "8-9": { key: "common-confessor", orationsKey: "john-mary-vianney", title: "St. John Mary Vianney, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Jean_Vianney" },
@@ -372,7 +372,7 @@
       var aw = 1 + weeksBetween(A.adventOne, sundayOnOrBefore(date));
       var akey = "ad-te-levavi", acolor = "violet";
       if (aw === 2) akey = "populus-sion";
-      else if (aw === 3) { akey = "gaudete"; acolor = "rose"; }
+      else if (aw === 3) { akey = "gaudete"; if (isSun) acolor = "rose"; }
       else if (aw === 4) akey = "rorate";
       // Fixed feasts displace an Advent weekday. Only the Immaculate Conception
       // (Dec 8) also displaces the Advent Sunday it falls on.
@@ -390,7 +390,8 @@
         }
       }
       return out({ title: ferial(aw, "of Advent", date, isSun), season: "advent", seasonLabel: "Advent",
-        color: acolor, dayKey: isSun ? akey : null, sundayKey: akey, seasonKey: "season-advent" });
+        color: acolor, dayKey: isSun ? akey : null, sundayKey: akey,
+        sundayTitle: ordinal(aw) + " Sunday of Advent", seasonKey: "season-advent" });
     }
 
     // ---- Christmastide (Dec 25 .. Jan 6); Jan 1 & Jan 6 handled above ----
@@ -422,7 +423,8 @@
         }
       }
       return out({ title: "Christmastide", season: "christmas", seasonLabel: "Christmastide",
-        color: "white", sundayKey: "puer-natus", seasonKey: "season-christmas" });
+        color: "white", sundayKey: "puer-natus", sundayTitle: "The Nativity of the Lord",
+        seasonKey: "season-christmas" });
     }
 
     // ---- Time after Epiphany (Jan 7 .. Septuagesima eve) ----
@@ -432,9 +434,22 @@
           seasonLabel: "Time after Epiphany", color: "white", rank: "Feast",
           dayKey: "holy-family", seasonKey: "season-ordinary" });
       }
+      // Weekdays keep the Epiphany's Mass until the first Sunday, then that Sunday's own
+      // (In excelso throno), which the Holy Family displaces on the Sunday itself. January
+      // 13 has the Epiphany's chants with prayers of its own. White lasts through that day
+      // (1962 Missal, pp. 35-38; Acta Apostolicae Sedis 52, 1960, p. 617 no. 119 and
+      // p. 710 nos. 23-24).
+      var inEpiphanytide = date <= ymd(Y, 1, 13);
+      if (sameDay(date, ymd(Y, 1, 13))) {
+        return out({ title: "The Commemoration of the Baptism of Our Lord Jesus Christ", season: "ordinary",
+          seasonLabel: "Time after Epiphany", color: "white", rank: "Duplex II classis",
+          dayKey: "ecce-advenit", orationsKey: "baptism-commemoration", seasonKey: "season-ordinary",
+          link: "https://en.wikipedia.org/wiki/Baptism_of_the_Lord" });
+      }
       var es = sundayOnOrBefore(date);
       var en = 1 + weeksBetween(A.holyFamily, es); // Holy Family is the 1st after Epiphany
-      var ekey = en <= 2 ? "epiph-2" : "epiph-3"; // 2nd = Omnis terra; 3rd–6th = Adorate Deum
+      // 2nd = Omnis terra; 3rd–6th = Adorate Deum
+      var ekey = en === 0 ? "ecce-advenit" : en <= 2 ? "epiph-" + en : "epiph-3";
       var eef = fixedFeast(date);
       if (eef && (!isSun || eef.outranksSunday)) {
         return out({ title: eef.title, season: "ordinary", seasonLabel: "Time after Epiphany",
@@ -448,9 +463,11 @@
             seasonKey: "season-ordinary", link: eel.link });
         }
       }
-      return out({ title: ferial(en, "Sunday after Epiphany", date, isSun, true), season: "ordinary",
-        seasonLabel: "Time after Epiphany", color: "green",
-        dayKey: isSun ? ekey : null, sundayKey: ekey, seasonKey: "season-ordinary" });
+      return out({ title: en === 0 ? WEEKDAY[dow(date)] + " after Epiphany"
+          : ferial(en, "Sunday after Epiphany", date, isSun, true), season: "ordinary",
+        seasonLabel: "Time after Epiphany", color: inEpiphanytide ? "white" : "green",
+        dayKey: isSun ? ekey : null, sundayKey: ekey, seasonKey: "season-ordinary",
+        sundayTitle: en === 0 ? "The Epiphany of the Lord" : ordinal(en) + " Sunday after Epiphany" });
     }
 
     // ---- Septuagesima (pre-Lent, violet, 3 Sundays) ----
@@ -474,7 +491,7 @@
       }
       return out({ title: isSun ? sname + " Sunday" : WEEKDAY[dow(date)] + " after " + sname,
         season: "lent", seasonLabel: "Septuagesima", color: "violet",
-        dayKey: isSun ? skey : null, sundayKey: skey, seasonKey: "season-lent" });
+        dayKey: isSun ? skey : null, sundayKey: skey, sundayTitle: sname + " Sunday", seasonKey: "season-lent" });
     }
 
     // ---- Lent & Passiontide (Ash Wednesday .. Holy Saturday) ----
@@ -520,7 +537,8 @@
             seasonKey: "season-lent", link: aaf.link });
         }
         return out({ title: WEEKDAY[dow(date)] + " after Ash Wednesday", season: "lent",
-          seasonLabel: "Lent", color: "violet", sundayKey: "misereris", seasonKey: "season-lent" });
+          seasonLabel: "Lent", color: "violet", sundayKey: "misereris",
+          sundayTitle: "Ash Wednesday", seasonKey: "season-lent" });
       }
       // Fixed solemnities (Joseph Mar 19, Annunciation Mar 25) displace a Lenten
       // weekday, but a Sunday of Lent outranks them (mirrors calendar.js:318).
@@ -542,14 +560,15 @@
       var lkey, ltitle, lcolor = "violet", llabel = "Lent";
       if (isPalm) { lkey = "palm"; ltitle = "Palm Sunday"; llabel = "Passiontide"; }
       else if (lw === 5) { lkey = "passion"; ltitle = "Passion Sunday (First Sunday of the Passion)"; llabel = "Passiontide"; }
-      else if (lw === 4) { lkey = "laetare"; ltitle = "Laetare Sunday (Fourth Sunday of Lent)"; lcolor = "rose"; }
+      else if (lw === 4) { lkey = "laetare"; ltitle = "Laetare Sunday (Fourth Sunday of Lent)"; if (isSun) lcolor = "rose"; }
       else { lkey = "lent-" + lw; ltitle = ordinal(lw) + " Sunday of Lent"; }
+      var lsunday = ltitle;
       if (!isSun) {
         ltitle = WEEKDAY[dow(date)] + " of the " + ordinal(lw) + " Week of Lent";
         if (lw >= 5) llabel = "Passiontide";
       }
       return out({ title: ltitle, season: "lent", seasonLabel: llabel, color: lcolor,
-        dayKey: isSun ? lkey : null, sundayKey: lkey, seasonKey: "season-lent",
+        dayKey: isSun ? lkey : null, sundayKey: lkey, sundayTitle: lsunday, seasonKey: "season-lent",
         link: isPalm ? "https://en.wikipedia.org/wiki/Palm_Sunday" : undefined });
     }
 
@@ -590,7 +609,8 @@
       }
       if (sameDay(date, addDays(A.pentecost, -1))) {
         return out({ title: "The Vigil of Pentecost", season: "easter", seasonLabel: "Eastertide",
-          color: "red", sundayKey: "sunday-after-ascension", seasonKey: "season-easter" });
+          color: "red", sundayKey: "sunday-after-ascension",
+          sundayTitle: "Sunday after the Ascension", seasonKey: "season-easter" });
       }
       // Eastertide Sundays/ferias by week index from Easter.
       var ew = weeksBetween(A.easterSun, sundayOnOrBefore(date));
@@ -598,11 +618,21 @@
         "easter-cantate", "easter-vocem"];
       var EASTER_TITLE = ["Easter", "Low Sunday (Quasimodo)", "Second Sunday after Easter",
         "Third Sunday after Easter", "Fourth Sunday after Easter", "Fifth Sunday after Easter"];
-      var ekey2 = EASTER_SUN[ew] || "resurrexi";
-      var etitle = isSun ? (EASTER_TITLE[ew] || "Eastertide")
-        : WEEKDAY[dow(date)] + (ew === 0 ? " in the Octave of Easter" : " after " + (EASTER_TITLE[ew] || "Easter"));
+      var ekey2 = EASTER_SUN[ew], etitle;
+      // From the Friday after the Ascension to the Friday before Pentecost, weekdays
+      // repeat the Ascension's Mass (1962 Missal, p. 332; Acta Apostolicae Sedis 52,
+      // 1960, pp. 712-713 no. 29).
+      if (date > A.ascension) {
+        ekey2 = "viri-galilaei";
+        etitle = WEEKDAY[dow(date)] + (ew === 5 ? " after the Ascension" : " after the Sunday after the Ascension");
+      } else {
+        etitle = isSun ? EASTER_TITLE[ew]
+          : WEEKDAY[dow(date)] + (ew === 0 ? " in the Octave of Easter" : " after " + EASTER_TITLE[ew]);
+      }
       return out({ title: etitle, season: "easter", seasonLabel: "Eastertide", color: "white",
-        dayKey: isSun ? ekey2 : null, sundayKey: ekey2, seasonKey: "season-easter" });
+        dayKey: isSun ? ekey2 : null, sundayKey: ekey2, seasonKey: "season-easter",
+        sundayTitle: date > A.ascension ? "The Ascension of the Lord"
+          : ew === 0 ? "Easter Sunday of the Resurrection" : EASTER_TITLE[ew] });
     }
 
     // ---- Time after Pentecost (after Pentecost .. Advent I eve) ----
@@ -631,7 +661,8 @@
     // The Octave of Pentecost: class I weekdays that keep Pentecost's red and chants.
     if (date < A.trinity) {
       return out({ title: WEEKDAY[dow(date)] + " in the Octave of Pentecost", season: "easter",
-        seasonLabel: "Eastertide", color: "red", sundayKey: "spiritus-domini", seasonKey: "season-easter" });
+        seasonLabel: "Eastertide", color: "red", sundayKey: "spiritus-domini",
+        sundayTitle: "Pentecost Sunday", seasonKey: "season-easter" });
     }
     // Every fixed feast displaces a weekday here, but only an outranksSunday feast
     // displaces the green Sunday after Pentecost it falls on.
@@ -672,11 +703,12 @@
       key = ei <= 2 ? "epiph-2" : "epiph-3";
       title = "Resumed " + ordinal(ei) + " Sunday after Epiphany";
     }
+    var sundayTitle = title;
     if (!isSun) {
       title = WEEKDAY[dow(date)] + " after the " + (w === 1 ? "First Sunday" : ordinal(w) + " Sunday") + " after Pentecost";
     }
     return out({ title: title, season: "ordinary", seasonLabel: label, color: "green",
-      dayKey: isSun ? key : null, sundayKey: key, seasonKey: "season-ordinary" });
+      dayKey: isSun ? key : null, sundayKey: key, sundayTitle: sundayTitle, seasonKey: "season-ordinary" });
 
     // ---- helpers ----
     function ferial(weekNo, seasonWord, d, isSunday, sundayWord) {

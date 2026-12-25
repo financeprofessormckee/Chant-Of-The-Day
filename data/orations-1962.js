@@ -314,6 +314,36 @@ window.ORATIONS_1962 = {
       translation: "Grant, O Lord Jesus, that we whom thou dost refresh with heavenly sacraments may ever imitate the example of thy holy Family: that at the hour of our death, thy glorious Virgin Mother meeting us together with blessed Joseph, we may deserve through thee to be received into the everlasting dwellings."
     }
   },
+  // The Commemoration of the Baptism of Our Lord, January 13 (1962 Missal, pp. 37-38).
+  "baptism-commemoration": {
+    collect: {
+      latin: "Deus, cujus Unigénitus in substántia nostræ carnis appáruit: præsta, quǽsumus; ut per eum, quem símilem nobis foris agnóvimus, intus reformári mereámur.",
+      translation: "O God, whose only-begotten Son appeared in the substance of our flesh: grant, we beseech thee, that through him, whom we have known outwardly to be like unto us, we may deserve to be inwardly made new."
+    },
+    secret: {
+      latin: "Hóstias tibi, Dómine, pro nati Fílii tui apparitióne deférimus, supplíciter exorántes: ut, sicut ipse nostrórum auctor est múnerum, ita sit ipse miséricors et suscéptor, Jesus Christus, Dóminus noster.",
+      translation: "We bring thee sacrifices, O Lord, for the appearing of thy Son who was born, humbly entreating: that as he is the author of our gifts, so may he mercifully receive them, Jesus Christ our Lord."
+    },
+    postcommunion: {
+      latin: "Cœlésti lúmine, quǽsumus, Dómine, semper et ubíque nos prǽveni: ut mystérium, cujus nos partícipes esse voluísti, et puro cernámus intúitu, et digno percipiámus afféctu.",
+      translation: "Go before us, we beseech thee, O Lord, with heavenly light, always and everywhere: that we may discern with clear sight, and receive with fitting love, the mystery of which thou hast willed us to be partakers."
+    }
+  },
+  // The First Sunday after Epiphany (1962 Missal, pp. 35-36).
+  "epiph-1": {
+    collect: {
+      latin: "Vota, quǽsumus, Dómine, supplicántis pópuli cœlésti pietáte proséquere: ut et, quæ agénda sunt, vídeant, et ad implénda, quæ víderint, convaléscant.",
+      translation: "Receive with heavenly mercy, we beseech thee, O Lord, the prayers of thy people who entreat thee: that they may both see what they ought to do, and have strength to fulfil what they have seen."
+    },
+    secret: {
+      latin: "Oblátum tibi, Dómine, sacrifícium, vivíficet nos semper et múniat.",
+      translation: "May the sacrifice offered to thee, O Lord, ever give us life and protect us."
+    },
+    postcommunion: {
+      latin: "Súpplices te rogámus, omnípotens Deus: ut, quos tuis réficis sacraméntis, tibi étiam plácitis móribus dignánter deservíre concédas.",
+      translation: "We humbly entreat thee, almighty God: that thou wouldst graciously grant those whom thou refreshest with thy sacraments to serve thee also by a life that is pleasing to thee."
+    }
+  },
   "epiph-2": {
     collect: {
       latin: "Omnípotens sempitérne Deus, qui cœléstia simul et terréna moderáris: supplicatiónes pópuli tui cleménter exáudi; et pacem tuam nostris concéde tempóribus.",

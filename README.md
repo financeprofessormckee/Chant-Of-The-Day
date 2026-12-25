@@ -84,6 +84,7 @@ Tract in Lent, Offertory, and Communion) across their entire temporal cycles:
   falls on January 7 or 8), the Ascension on the Seventh Sunday of Easter, and
   Corpus Christi on the Sunday after Trinity. The 2nd Sunday after the Nativity
   and 7th Sunday of Easter chants stay in the data but no date resolves to them.
+  Only Solemnities and Feasts of the Lord replace a Sunday in Ordinary Time.
 - **1962 calendar**: Advent through Epiphanytide, Septuagesima, Lent, Passiontide
   and Holy Week, Eastertide, and every Sunday after Pentecost, plus Trinity,
   Corpus Christi, Sacred Heart, and Christ the King.
@@ -152,6 +153,13 @@ in both calendars against published dates. The tests use only Node.js built-ins.
 Run `node tests/proper-masses-tests.cjs` from the repository root. It checks the
 1962 Masses of St. Ignatius, the Chair of St. Peter and St. Nicholas: their dates,
 the chants the page offers, and that the Latin shown matches the words sung.
+
+### Liturgical day tests
+
+Run `node tests/liturgical-day-tests.cjs` from the repository root. It checks the
+title, color, chants and fallback note of days in both calendars, such as the
+weekdays after the Epiphany and the Ascension, against the 1962 Missal, the 1960
+rubrics, and the norms of the modern calendar.
 
 ### Playback tests
 

@@ -148,7 +148,8 @@ test('1962 saints sing the Commons that the 1961 Graduale assigns them', () => {
         if (!/^St/.test(resolved.title)) continue;
         const parts = Array.from(app.partsForDay(resolved));
         seen.push(parts[0].entry.title);
-        assert.equal(parts.length, 5, `${year}-${day}`);
+        // Eastertide has no Gradual, so St. Anicetus (April 17) can have four chants.
+        assert.equal(parts.length, resolved.season === 'easter' ? 4 : 5, `${year}-${day}`);
       }
       if (!seen.length || seen.some((title) => title !== introit)) wrong.push([day, introit, seen[0]]);
     }
@@ -179,8 +180,7 @@ test('every martyr of the 1962 calendar is red', () => {
   for (let day = Date.UTC(2025, 0, 1); day < Date.UTC(2032, 0, 1); day += 86400000) {
     const date = new Date(day).toISOString().slice(0, 10);
     const { title, color } = app.window.RESOLVE_DAY(date);
-    // The Holy Innocents keep violet, as calendar-1962.js sets it.
-    if (/Martyr/.test(title) && !/Innocents/.test(title) && color !== 'red') wrong.push([date, title, color]);
+    if (/Martyr/.test(title) && color !== 'red') wrong.push([date, title, color]);
   }
   assert.deepEqual(wrong, []);
 });

@@ -164,20 +164,17 @@ function resolveKeyFor(baseKey, cycle, part, paschal, commonKey) {
 }
 
 // Try the day's own proper, then the Sunday that governs this week, then walk
-// back up to two weeks to the nearest authored Sunday, then (introit only) the
+// back up to two more weeks to the nearest authored Sunday, then (introit only) the
 // season anchor. Same logic for every part — a ferial day inherits the governing
 // Sunday's offertory/communion just as it inherits the introit.
 function pickPart(day, part) {
-  // Paschal time sings a second Alleluia in place of the Gradual for EVERY
-  // Mass, including a Common-of-Saints Mass or a self-contained sanctoral
-  // proper — not just the temporal Sundays (which already model this by simply
-  // not authoring a "gradual" key). A day's own "gradual" entry stays defined
-  // year-round, so it must be suppressed explicitly here rather than left to
-  // fall through pickPart's usual walk-back, which would otherwise wander into
-  // a neighboring day (even Easter Sunday's own Gradual) that has nothing to do
-  // with this feast.
-  if (part === "gradual" && day.season === "easter" && day.dayKey &&
-      getPart((day.commonKey || day.dayKey) + "-paschal", "alleluia")) {
+  // Paschal time sings a second Alleluia in place of the Gradual at every Mass,
+  // a saint's or a Common's included, so none is shown even when the Mass authors
+  // one for the rest of the year. Easter Day and its week keep Easter's own
+  // ("resurrexi"). Holy Thursday also keeps its Gradual, because the 1962 resolver
+  // counts that day in the "easter" season.
+  if (part === "gradual" && day.season === "easter" &&
+      !["resurrexi", "nos-autem"].includes(day.dayKey || day.sundayKey)) {
     return { entry: null, from: null };
   }
   const paschal = day.season === "easter";
@@ -190,9 +187,10 @@ function pickPart(day, part) {
   // formulary genuinely lacks.
   if (day.commonKey) return { entry: null, from: null };
   const sk = resolveKeyFor(day.sundayKey, day.cycle, part, paschal);
-  if (sk) return { entry: getPart(sk, part), from: day.isSunday ? null : describeSunday(day) };
+  if (sk) return { entry: getPart(sk, part), from: day.isSunday ? null : day.sundayTitle };
   const base = fromIso(day.date);
-  for (let i = 1; i <= 14; i++) {
+  // Two weeks back from the governing Sunday, so a weekday finds what its Sunday finds.
+  for (let i = 1; i <= 14 + base.getUTCDay(); i++) {
     // Pass an ISO string (parsed in UTC) — handing RESOLVE_DAY a UTC-built Date
     // would be re-read with local accessors and slip back a day west of UTC.
     const prev = window.RESOLVE_DAY(toIso(addDays(base, -i)));
@@ -205,13 +203,22 @@ function pickPart(day, part) {
     // borrow Palm Sunday's). Seasons are contiguous, so the first day of a
     // different season ends the walk.
     if (prev.season !== day.season) break;
-    const key = resolveKeyFor(prev.dayKey, prev.cycle, part) || resolveKeyFor(prev.sundayKey, prev.cycle, part);
-    if (key) return { entry: getPart(key, part), from: prev.title };
+    const sunday = sundayMassOf(prev);
+    const key = sunday && resolveKeyFor(sunday.key, prev.cycle, part);
+    if (key) return { entry: getPart(key, part), from: sunday.title };
   }
   if (part === "introit" && day.seasonKey && INTROITS[day.seasonKey]) {
     return { entry: INTROITS[day.seasonKey], from: "this season" };
   }
   return { entry: null, from: null };
+}
+
+// The Sunday Mass a day stands under: the one that governs a weekday, or a Sunday's
+// own. A saint's Mass has none, on a weekday or on a Sunday it displaces, so the
+// walk-backs never borrow from it.
+function sundayMassOf(day) {
+  if (day.sundayKey) return { key: day.sundayKey, title: day.sundayTitle };
+  return day.isSunday && !day.fixedDate ? { key: day.dayKey, title: day.title } : null;
 }
 
 // The ordered parts available for a day, each with its ferial-fallback note.
@@ -328,25 +335,16 @@ function pickOrations(day) {
   const ownKey = day.orationsKey || day.dayKey;
   if (ownKey && ORATIONS[ownKey]) return { entry: ORATIONS[ownKey], from: null };
   if (day.sundayKey && ORATIONS[day.sundayKey]) {
-    return { entry: ORATIONS[day.sundayKey], from: day.isSunday ? null : describeSunday(day) };
+    return { entry: ORATIONS[day.sundayKey], from: day.isSunday ? null : day.sundayTitle };
   }
   const base = fromIso(day.date);
   for (let i = 1; i <= 14; i++) {
     const prev = window.RESOLVE_DAY(toIso(addDays(base, -i)));
     if (prev.season !== day.season) break;
-    const prevKey = prev.orationsKey || prev.dayKey;
-    if (prevKey && ORATIONS[prevKey]) return { entry: ORATIONS[prevKey], from: prev.title };
-    if (prev.sundayKey && ORATIONS[prev.sundayKey]) return { entry: ORATIONS[prev.sundayKey], from: prev.title };
+    const sunday = sundayMassOf(prev);
+    if (sunday && ORATIONS[sunday.key]) return { entry: ORATIONS[sunday.key], from: sunday.title };
   }
   return { entry: null, from: null };
-}
-
-function describeSunday(day) {
-  // sundayKey like "ot-11" -> a readable "11th Sunday in Ordinary Time" comes from
-  // the governing Sunday's own resolution; cheap to recompute.
-  const base = fromIso(day.date);
-  const sunday = addDays(base, -base.getUTCDay());
-  return window.RESOLVE_DAY(toIso(sunday)).title;
 }
 
 /* ---- Rendering ----------------------------------------------------------- */

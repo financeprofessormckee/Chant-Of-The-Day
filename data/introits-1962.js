@@ -212,6 +212,19 @@ window.INTROITS_1962 = {
       source: "Liturgia Latina blog, “The Latin of the Introits, The Holy Family - Exsultat gaudio”; dailycatholic.org, “Feast of the Holy Family.”",
     },
   },
+  // The First Sunday after Epiphany, sung on the weekdays that follow it because the
+  // Holy Family takes the Sunday. Texts checked against the 1962 Missal, pp. 35-36.
+  "epiph-1": {
+    title: "In excelso throno",
+    latin: "In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum : ecce, cujus impérii nomen est in aetérnum.",
+    translation: "On a high throne I saw a man sitting, whom a multitude of angels adores, singing psalms together: behold him, the name of whose empire is for ever.",
+    mode: "Introit · Mode VIII",
+    reference: "",
+    gabc: "(c4) IN(g) ex(gh)cél(h)so(f) thro(hfh)no(h.) *(,) vi(jj)di(g) se(gh/i.h!iwj)dé(hjg)re(g.f!gwh_g) vi(ghg___)rum,(g.) (:) quem(fg) ad(gh)ó(h!jjg//h!jjh)rat(ghg.) (,) mul(f)ti(gh)tú(jjk)do(j) An(j)ge(j_i)ló(jkjijh)rum,(h.) (;) psal(g)lén(gh!jjjvH'~G~)tes(h_g) in(hfg) u(ixhg/hig)num :(fgFD.1) (:) ec(df!gh)ce(g.) (,) cu(gh~)jus(hgh) im(fg)pé(gjj)ri(h.g!hwi_[oh:h]h)i(h_f) no(g)men(hj) est(ii/j_g.) (,) in(jj) ae(hfh_g)tér(ghg___)num.(g.) (::)",
+    source: "Graduale Romanum (GregoBase #20)",
+    fullGabc: "(c4) IN(g) ex(gh)cél(h)so(f) thro(hfh)no(h.) *(,) vi(jj)di(g) se(gh/i.h!iwj)dé(hjg)re(g.f!gwh_g) vi(ghg___)rum,(g.) (:) quem(fg) ad(gh)ó(h!jjg//h!jjh)rat(ghg.) (,) mul(f)ti(gh)tú(jjk)do(j) An(j)ge(j_i)ló(jkjijh)rum,(h.) (;) psal(g)lén(gh!jjjvH'~G~)tes(h_g) in(hfg) u(ixhg/hig)num :(fgFD.1) (:) ec(df!gh)ce(g.) (,) cu(gh~)jus(hgh) im(fg)pé(gjj)ri(h.g!hwi_[oh:h]h)i(h_f) no(g)men(hj) est(ii/j_g.) (,) in(jj) ae(hfh_g)tér(ghg___)num.(g.) (::) Ps. Ju(g)bi(hg)lá(gj)te(j) De(j)o(ji) o(jk)mnis(k) ter(jk)ra :(j.) *(:) ser(jh~)ví(hj)te(j) Dó(j)mi(j)no(jji) in(gh) lae(ji)tí(h)ti(h)a.(g.) (::) Gló(g)ri(hg)a(gj) Pa(j)tri.(j) (::) E(j) u(jji) o(gh) u(ji) a(h) e.(g.) (::)",
+    verse: { latin: "Jubiláte Deo omnis terra : servíte Dómino in laetítia.", translation: "Sing joyfully to God, all the earth: serve the Lord with gladness.", gloriaPatri: true },
+  },
   "epiph-2": {
     title: "Omnis terra",
     latin: "Omnis terra adóret te, Deus, et psallat tibi : psalmum dicat nómini tuo, Altíssime.",

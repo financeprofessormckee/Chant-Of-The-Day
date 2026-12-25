@@ -2270,6 +2270,45 @@ window.PROPERS_1962 = {
       },
     },
   },
+  // The First Sunday after Epiphany (see data/introits-1962.js); 1962 Missal, p. 36.
+  "epiph-1": {
+    gradual: {
+      title: "Benedictus Dominus Deus Israel",
+      latin: "Benedíctus Dóminus Deus Israel, qui facit mirabília magna solus a saéculo. ℣. Suscípiant montes pacem pópulo tuo, et colles justítiam.",
+      translation: "Blessed be the Lord, the God of Israel, who alone does great wonders from of old. ℣. Let the mountains receive peace for your people, and the hills justice.",
+      mode: "Gradual · Mode VII",
+      reference: "Ps. 72:18, 3",
+      gabc: "(c3) BE(e)ne(e)dí(e/fgf)ctus(e/ffe.) (,) * Dó(ehhi)mi(f)nus(e[ll:1]d/effe.) (;) De(gghf)us(hi) Is(igh)ra(fhG'E)el,(ev.df/hg/hiffe/fe!hhf/hee[ll:1]d.0) (:) qui(ef) fa(de)cit(effefvfe/fhhfh.) (,) mi(ef)ra(e)bí(d!f'h)li(hi)a(igh) ma(fg~)gna(e.) (,) so(de/f_e/fhg___)lus(hig'hvF'E) (,) (ffe/ff//ef!hhhfhvvGF'hee[ll:1]d.0) (:) a(df) saé(f'!hi/kki)cu(ihhvG'E)lo.(f/hhh/ijhhe) (,) (hhjvIH'GE//f!gwh_g/ihh'hvF'Ef_gffe.) (::) ℣. Sus(eh)cí(hi)pi(ijIH')ant(ihhg~) mon(hi/hihi)tes(i_[hl:1]k_[hl:1]i_[hl:1]!jwk_[hl:1]jkvJIji..) (;) pa(i/jg/h_i//ji/jg/h_i)(,)(kkh/jijvHF'gwh!iv.giH'GE)(,)(f!hgh./fh//ghF'De.)(;)(i_[uh:l]jI'//Ef_e//f!gwh!iv.h!kki)(,)([oh:{]k_j/l_[oh:}]klvKI.//kjkvIH'iwj)cem(ijhivHGhg..) (:) pó(iji/kki/jil)pu(kj)lo(jlkk/iji.) (,) tu(ij//hk/jki/jji)o,(i.) (:) et(gh'i~) col(i/jg/h_i//ji/jg/h_i)(,)(kvvI'H)les(ig'hvF'E) (,) (f_egvF'ED'db.) *(;) ju(e)stí(e.f!gwh!ivH//E.fhe/fe)ti(de)am.(e.) (;) (ei/k.i!jwk_[hl:1]i/kkihhf//egFE.) (::)",
+      source: "Graduale Romanum (GregoBase #553)",
+    },
+    alleluia: {
+      title: "Jubilate Deo omnis terra",
+      latin: "Allelúia. ℣. Jubiláte Deo omnis terra : servíte Dómino in laetítia.",
+      translation: "Alleluia. ℣. Sing joyfully to God, all the earth: serve the Lord with gladness.",
+      mode: "Alleluia · Mode III",
+      reference: "Ps. 100:1",
+      gabc: "(c4) AL(eef)le(dg)lú(g_[oh:h]i_[oh:h]h_[oh:h]!iwj){ia}.(ijh___/igge.) *(,) ij.(gvgfgjvIG'FEf_gffe.) (::) ℣. Ju(g)bi(g)lá(gi)te(i) De(i.h!iwji)o(iv.hihhg.) (;) o(jv.jjj/gh~)mnis(h') ter(i/jkH'Gi!kjk)ra :(ji..) (:) ser(g)ví(g!jj)te(h!jj) Dó(ghf___/gf/!f'fd)(,)(fhG'Fghg)mi(egff)no(fe..) *(;) in(eef) lae(dg)tí(gj)ti(i/jkH'Gj)a.(i.) (,) (g.h!iwjij//ijihihghGE.) (,) (gvgfgjvIG'FEf_gffe.) (::)",
+      source: "Graduale Romanum (GregoBase #802)",
+    },
+    offertory: {
+      title: "Jubilate Deo omnis terra",
+      latin: "Jubiláte Deo omnis terra : jubiláte Deo omnis terra, servíte Dómino in laetítia : intráte in conspéctu ejus in exsultatióne, quia Dóminus ipse est Deus.",
+      translation: "Sing joyfully to God, all the earth: sing joyfully to God, all the earth, serve the Lord with gladness: come in before his presence with exceeding great joy, for the Lord he is God.",
+      mode: "Offertory · Mode V",
+      reference: "Ps. 100:1-2",
+      gabc: "(c3) JU(d)bi(d)lá(gxfhF'Efge)te(d) De(ev.dedde)o(e.) *(;) o(gxgf~)mnis(ghggvE'De.) (,) ter(df'!hvjvIHgxfhg/!ge)(,)(gxgf/ghE'De_[oh:h][ll:1]d)ra :(d) (:) ju(d)bi(d)lá(fhh'1hhf//hihhvF'ED)(,)(fhF'EfhF'Efhhf//hjIH.)(,)(f!hhjvIH'ihh'hf)(,)(gxgvFEfvEDffe/ff//ef!hhf/hjIH'hf.)(,)(f/hhf/he)te(d) De(ev.dedde)o(e.) (;) o(gxf.g!hwi_[oh:h]h)mnis(gxghggvE'De.) (`) ter(gxdf'!hvjvIHfhgge/ggge)(,)(gxgf/ghE'De_[oh:h][ll:1]d)ra,(d.) (:) ser(d)ví(f!hfg)te(ef) Dó(hh/fig/hjI'HivHF)mi(f_[oh:h]g_[oh:h]f_[oh:h])no(f.) (;) in(f) lae(ehf//hjI'HivHF')tí(f)ti(f!gwh_f)a :(f.) (:) in(d)trá(f!hhhi)te(h.) (,) in(f) con(hhi)spé(hi)ctu(h) e(hjI'GhvGF'g)jus(gf..) (;) in(f) ex(f!gwh)sul(fe~)ta(f_e)ti(edf)ó(fhef)ne,(ef..) (;) qui(h_fivH'GE)a(ef) Dó(f!h'i)mi(ihhf)nus(fhE'De.) (;) i(de'f//e.f!gwh)pse(h_g./hg/hf) est(hghF'E) De(efE'D)us.(d.) (::)",
+      source: "Graduale Romanum (GregoBase #718)",
+    },
+    communion: {
+      title: "Fili quid fecisti",
+      latin: "Fili, quid fecísti nobis sic? ego et pater tuus doléntes quaerebámus te. Et quid est quod me quaerebátis? nesciebátis, quia in his quae Patris mei sunt, opórtet me esse?",
+      translation: "Son, why have you done so to us? Your father and I have sought you sorrowing. And how is it that you sought me? Did you not know that I must be about my Father's business?",
+      mode: "Communion · Mode I",
+      reference: "Luke 2:48-49",
+      gabc: "(c4) FI(fdf)li,(f.) *(,) quid(f) fe(fe)cí(gh)sti(h) no(hfg)bis(g) sic?(efd.1) (;) e(d!ff)go(d!ff) et(fd~) pa(fh)ter(g) tu(ixhihhg)us(g.) (,) do(g)lén(fefv_E~D~)tes(e_[oh:h][ll:1]d) quae(f)re(gh)bá(hgh)mus(f_[oh:h]g_[oh:h]f_[oh:h]) te.(f.) (:) Et(f) quid(ixhih) est(h) quod(g) me(ixhih) quae(g)re(f)bá(ff/g_[oh:h]f)tis?(f.) (;) ne(f)sci(h)e(g)bá(g!jj)tis(ixh_[oh:h]i_[oh:h]h._[oh:h]) (,) qui(f)a(f) in(gh) his(h) quae(g) Pa(gj)tris(jjj) me(g)i(g.h!iw!jvIH) sunt,(hgh.) (,) o(gh)pór(dg~)tet(g_[uh:l]h) me(fvED) es(d_[oh:h]e_[oh:h]d_[oh:h])se?(d.) (::)",
+      source: "Graduale Romanum (GregoBase #705)",
+    },
+  },
   "epiph-2": {
     gradual: {
       title: "Misit Dominus verbum suum",
