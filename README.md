@@ -147,6 +147,11 @@ Run `node tests/playback-tests.cjs` from the repository root. A simulated clock,
 Web Audio context and score SVG let Node check note highlighting, rests, tempo
 changes and stopping offline without a browser or audio device.
 
+### Alleluia and Tract tests
+
+Run `node tests/alleluia-tract-tests.cjs` from the repository root. It checks that a
+weekday without its own Mass shows an Alleluia or a Tract, whichever its season sings.
+
 ---
 
 ## Adding or fixing chant data
