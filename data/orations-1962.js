@@ -2729,5 +2729,50 @@ window.ORATIONS_1962 = {
       latin: "Hæc nos commúnio, Dómine, purget a crímine: et, intercedénte beáto Eusébio Mártyre tuo atque Pontífice, cœléstis remédii fáciat esse consórtes.",
       translation: "May this communion, O Lord, cleanse us from sin: and, through the intercession of blessed Eusebius, thy Martyr and Bishop, make us partakers of the heavenly remedy."
     }
-  }
+  },
+
+  "ignatius-antioch": {
+    collect: {
+      latin: "Infirmitátem nostram réspice, omnípotens Deus: et, quia pondus própriæ actiónis gravat, beáti Ignátii Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat.",
+      translation: "Look upon our weakness, almighty God: and, since the burden of our own doing weighs us down, may the glorious intercession of blessed Ignatius, thy Martyr and Bishop, protect us."
+    },
+    secret: {
+      latin: "Hóstias tibi, Dómine, beáti Ignátii Mártyris tui atque Pontíficis dicátas méritis, benígnus assúme: et ad perpétuum nobis tríbue proveníre subsídium.",
+      translation: "Graciously accept, O Lord, these offerings dedicated through the merits of blessed Ignatius, thy Martyr and Bishop: and grant that they may be a lasting help to us."
+    },
+    postcommunion: {
+      latin: "Refécti participatióne múneris sacri, quǽsumus, Dómine, Deus noster: ut, cujus exséquimur cultum, intercedénte beáto Ignátio Mártyre tuo atque Pontífice, sentiámus efféctum.",
+      translation: "Refreshed by partaking of this sacred gift, we beseech thee, O Lord our God: that, through the intercession of blessed Ignatius, thy Martyr and Bishop, whose observance we keep, we may feel its effect."
+    }
+  },
+
+  "chair-peter": {
+    collect: {
+      latin: "Deus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cœléstis, ligándi atque solvéndi pontifícium tradidísti: concéde; ut, intercessiónis ejus auxílio, a peccatórum nostrórum néxibus liberémur.",
+      translation: "O God, who, in giving the keys of the heavenly kingdom to blessed Peter thy Apostle, didst entrust to him the high-priestly power to bind and to loose: grant that, by the help of his intercession, we may be freed from the bonds of our sins."
+    },
+    secret: {
+      latin: "Ecclésiæ tuæ, quǽsumus, Dómine, preces et hóstias beáti Petri Apóstoli comméndet orátio: ut, quod pro illíus glória celebrámus, nobis prosit ad véniam.",
+      translation: "May the prayer of blessed Peter the Apostle, we beseech thee, O Lord, commend to thee the petitions and offerings of thy Church: that what we celebrate for his glory may avail us unto pardon."
+    },
+    postcommunion: {
+      latin: "Lætíficet nos, Dómine, munus oblátum: ut, sicut in Apóstolo tuo Petro te mirábilem prædicámus; sic per illum tuæ sumámus indulgéntiæ largitátem.",
+      translation: "May the gift we have offered gladden us, O Lord: that, as we proclaim thee wonderful in thine Apostle Peter, so through him we may receive the abundance of thy forgiveness."
+    }
+  },
+
+  "nicholas": {
+    collect: {
+      latin: "Deus, qui beátum Nicoláum Pontíficem innúmeris decorásti miráculis: tríbue, quǽsumus; ut ejus méritis et précibus a gehénnæ incéndiis liberémur.",
+      translation: "O God, who didst adorn blessed Nicholas the Bishop with countless miracles: grant, we beseech thee, that by his merits and prayers we may be delivered from the fires of hell."
+    },
+    secret: {
+      latin: "Sanctífica, quǽsumus, Dómine Deus, hæc múnera, quæ in sollemnitáte sancti Antístitis tui Nicolái offérimus: ut per ea vita nostra inter advérsa et próspera úbique dirigátur.",
+      translation: "Sanctify, we beseech thee, O Lord God, these gifts which we offer on the solemnity of thy holy Bishop Nicholas: that by them our life may be guided everywhere, in adversity and in prosperity."
+    },
+    postcommunion: {
+      latin: "Sacrifícia, quæ súmpsimus, Dómine, pro sollemnitáte sancti Pontíficis tui Nicolái, sempitérna nos protectióne consérvent.",
+      translation: "May the sacrifice of which we have partaken, O Lord, on the solemnity of thy holy Bishop Nicholas, preserve us with everlasting protection."
+    }
+  },
 };

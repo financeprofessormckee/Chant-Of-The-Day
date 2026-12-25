@@ -98,9 +98,10 @@ browsable section of its own.
 **Every day of both calendars renders a chant**, verified by a full-year
 audit of each calendar's day-resolution logic (2026-07-14). Good Friday and
 the Easter Vigil are the sole exception: they have no Introit in either
-Missal by design, not a gap. A small number of individual saints (Sylvester
-I, the Chair of St. Peter, Ignatius of Antioch, Nicholas) still need their
-proper texts hand-authored rather than resolving through a Common.
+Missal by design, not a gap. On the modern calendar a small number of
+individual saints (Sylvester I, the Chair of St. Peter, Ignatius of Antioch,
+Nicholas) still need their proper texts hand-authored rather than resolving
+through a Common. On the 1962 calendar only Sylvester I does.
 
 Both calendars intentionally reuse a single authored chant under more than one
 key/Sunday where the Graduale itself repeats the same text (e.g. modern
@@ -140,6 +141,12 @@ works, since the data is loaded as scripts, not fetched.)
 
 Run `node tests/model-tests.cjs` from the repository root to check date resolution
 in both calendars against published dates. The tests use only Node.js built-ins.
+
+### Proper Mass tests
+
+Run `node tests/proper-masses-tests.cjs` from the repository root. It checks the
+1962 Masses of St. Ignatius, the Chair of St. Peter and St. Nicholas: their dates,
+the chants the page offers, and that the Latin shown matches the words sung.
 
 ### Playback tests
 

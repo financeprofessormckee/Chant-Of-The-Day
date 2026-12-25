@@ -78,8 +78,10 @@
   // Conception alone also displaces a class I Sunday, the one of Advent it meets.
   var SANCTORAL_1962 = {
     "1-20": { key: "fabian-sebastian", title: "Sts. Fabian and Sebastian, Martyrs", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Sebastian" },
+    "2-1": { key: "ignatius-antioch", title: "St. Ignatius, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Ignatius_of_Antioch" },
     "2-2": { key: "candlemas", outranksSunday: true, title: "The Purification of the Blessed Virgin Mary (Candlemas)", rank: "Feast", color: "white", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
     "2-12": { key: "seven-founders", title: "Ss. Seven Founders of the Servite Order, Confessors", rank: "Duplex", color: "white", link: "https://en.wikipedia.org/wiki/Seven_Holy_Founders_of_the_Servite_Order" },
+    "2-22": { key: "chair-peter", title: "The Chair of St. Peter, Apostle", rank: "Duplex II classis", color: "white", link: "https://en.wikipedia.org/wiki/Chair_of_Saint_Peter" },
     "2-24": { key: "common-apostles", orationsKey: "matthias", title: "St. Matthias, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Matthias" },
     "3-19": { key: "joseph", title: "St. Joseph, Spouse of the Blessed Virgin Mary", rank: "Duplex I classis", color: "white", link: "https://en.wikipedia.org/wiki/Saint_Joseph" },
     "3-25": { key: "annunciation", title: "The Annunciation of the Blessed Virgin Mary", rank: "Duplex I classis", color: "white", link: "https://en.wikipedia.org/wiki/Annunciation" },
@@ -113,6 +115,7 @@
     "11-18": { key: "dedication-lateran", title: "The Dedication of the Basilicas of Sts. Peter and Paul, Apostles",
       rank: "Duplex majus", color: "white", link: "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica" },
     "11-30": { key: "andrew", title: "St. Andrew, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Andrew_the_Apostle" },
+    "12-6": { key: "nicholas", title: "St. Nicholas, Bishop and Confessor", rank: "Duplex", color: "white", link: "https://en.wikipedia.org/wiki/Saint_Nicholas" },
     "12-8": { key: "immaculate-conception", outranksSunday: true, title: "The Immaculate Conception of the Blessed Virgin Mary",
       rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Immaculate_Conception" },
     "12-21": { key: "thomas-apostle", title: "St. Thomas, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Thomas_the_Apostle" },
@@ -509,6 +512,13 @@
           link: "https://en.wikipedia.org/wiki/Holy_Saturday" });
       }
       if (date < A.lentOne) { // Thu–Sat after Ash Wednesday
+        // A class II feast (the Chair of Peter, St. Matthias) outranks these ferias.
+        var aaf = fixedFeast(date);
+        if (aaf && /II classis/.test(aaf.rank)) {
+          return out({ title: aaf.title, season: "lent", seasonLabel: "Lent",
+            color: aaf.color || "white", rank: aaf.rank, dayKey: aaf.key, orationsKey: aaf.orationsKey, commonKey: aaf.commonKey,
+            seasonKey: "season-lent", link: aaf.link });
+        }
         return out({ title: WEEKDAY[dow(date)] + " after Ash Wednesday", season: "lent",
           seasonLabel: "Lent", color: "violet", sundayKey: "misereris", seasonKey: "season-lent" });
       }

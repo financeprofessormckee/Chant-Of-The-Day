@@ -240,6 +240,11 @@ function partsForDay(day) {
       return;
     }
     if (selfContained && (part === "alleluia" || part === "tract")) {
+      // A Mass that authors both sings the Tract from Septuagesima to Easter and
+      // the Alleluia the rest of the year (e.g. St. Ignatius, Feb 1 in 1962).
+      const other = part === "alleluia" ? "tract" : "alleluia";
+      const inSeason = day.season === "lent" ? "tract" : "alleluia";
+      if (part !== inSeason && resolveKeyFor(day.dayKey, day.cycle, other, false, day.commonKey)) return;
       // Commons of Saints are always self-contained (they author every part
       // at their own dayKey), so this is the only place a Common's Alleluia
       // is ever resolved — the paschal preference has to apply here too, not
