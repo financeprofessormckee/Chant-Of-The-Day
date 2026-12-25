@@ -865,7 +865,7 @@ window.COMMON_PROPERS = {
     },
     offertory: {
       title: "Confitebuntur caeli",
-      latin: "Confitebúntur caéli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúja, allelúja.",
+      latin: "Confitebúntur caeli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúia, allelúia.",
       translation: "The heavens shall confess your wonders, O Lord: and your truth in the church of the saints, alleluia, alleluia.",
       mode: "Offertory · Common of a Martyr (Paschal Time) · Mode VII",
       reference: "Ps. 89:6",
@@ -906,7 +906,7 @@ window.COMMON_PROPERS = {
     },
     offertory: {
       title: "Confitebuntur caeli",
-      latin: "Confitebúntur caéli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúja, allelúja.",
+      latin: "Confitebúntur caeli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúia, allelúia.",
       translation: "The heavens shall confess your wonders, O Lord: and your truth in the church of the saints, alleluia, alleluia.",
       mode: "Offertory · Common of a Martyr (Paschal Time) · Mode VII",
       reference: "Ps. 89:6",

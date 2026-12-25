@@ -137,6 +137,11 @@ python -m http.server 8767
 then open <http://localhost:8767/>. (Opening `index.html` straight from disk also
 works, since the data is loaded as scripts, not fetched.)
 
+### Chant part tests
+
+Run `node tests/chant-part-tests.cjs` from the repository root. It checks that no
+chant is entered under the wrong part of the Mass, such as an Offertory as a Gradual.
+
 ### Calendar tests
 
 Run `node tests/model-tests.cjs` from the repository root to check date resolution
