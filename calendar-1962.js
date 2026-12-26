@@ -22,7 +22,8 @@
  *     solemnities (Assumption, All Saints, All Souls, Immaculate Conception) that
  *     the modern calendar already authors with identical Graduale chant text — see
  *     the FIXED map below. The rest of the 1962 *sanctoral* (saints' days), octaves,
- *     and commemorations are out of scope — intentional gaps, not bugs.
+ *     and commemorations are out of scope — intentional gaps, not bugs. The one
+ *     commemoration shown is St. Sylvester's, December 31, in the `commemoration` field.
  *   - Occurrence follows the 1960 rubrics where a feast meets a Sunday or is impeded:
  *     see outranksSunday and transfersFor below.
  *   - Epiphany fixed to Jan 6; Ascension on Thursday; Corpus Christi on its Thursday;
@@ -406,10 +407,10 @@
           seasonLabel: "Christmastide", color: "white", rank: "Feast",
           dayKey: "holy-name", seasonKey: "season-christmas" });
       }
-      // Fixed feasts within Christmastide (Stephen/John/Innocents Dec 26-28,
-      // Sylvester Dec 31, etc.) displace a Christmas-Time weekday, but a Sunday
-      // (Holy Family or the Sunday within the Octave, already handled above)
-      // outranks them (mirrors calendar.js:297).
+      // Fixed feasts within Christmastide (Stephen/John/Innocents Dec 26-28)
+      // displace a Christmas-Time weekday, but a Sunday (the Holy Name or the Sunday
+      // within the Octave, already handled above) outranks them (mirrors calendar.js).
+      // Sylvester (Dec 31) displaces nothing: the 1960 calendar only commemorates him.
       if (!isSun) {
         var cf = fixedFeast(date); if (cf) {
           return out({ title: cf.title, season: "christmas", seasonLabel: "Christmastide",
@@ -422,8 +423,13 @@
             seasonKey: "season-christmas", link: cl.link });
         }
       }
+      // December 31 keeps the Mass of the Christmas octave and commemorates St. Sylvester.
+      // When it is a Sunday, handled above, he is not commemorated (GCatholic's 1962
+      // calendars, December 31 of 2024 and 2028: gcatholic.org/calendar/2028/Extraordinary-en).
+      var sylvester = date.getUTCMonth() === 11 && date.getUTCDate() === 31;
       return out({ title: "Christmastide", season: "christmas", seasonLabel: "Christmastide",
         color: "white", sundayKey: "puer-natus", sundayTitle: "The Nativity of the Lord",
+        commemoration: sylvester ? "Commemoration of St. Sylvester I, Pope and Confessor" : undefined,
         seasonKey: "season-christmas" });
     }
 

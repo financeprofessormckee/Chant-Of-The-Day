@@ -16,6 +16,7 @@ const scoreEl = document.getElementById("score");
 const seasonPill = document.getElementById("season-pill");
 const dayDate = document.getElementById("day-date");
 const dayTitle = document.getElementById("day-title");
+const dayCommemoration = document.getElementById("day-commemoration");
 const dayLink = document.getElementById("day-link");
 const daySermons = document.getElementById("day-sermons");
 const daySermonsList = document.getElementById("day-sermons-list");
@@ -389,6 +390,8 @@ function renderDayCard(day) {
     : day.rank + " · " + seasonName;
   dayDate.textContent = prettyDate(day.date);
   dayTitle.textContent = day.title;
+  dayCommemoration.textContent = day.commemoration || "";
+  dayCommemoration.hidden = !day.commemoration;
   if (day.link) {
     dayLink.href = day.link;
     dayLink.hidden = false;

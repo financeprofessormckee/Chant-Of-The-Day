@@ -99,10 +99,23 @@ browsable section of its own.
 **Every day of both calendars renders a chant**, verified by a full-year
 audit of each calendar's day-resolution logic (2026-07-14). Good Friday and
 the Easter Vigil are the sole exception: they have no Introit in either
-Missal by design, not a gap. On the modern calendar a small number of
-individual saints (Sylvester I, the Chair of St. Peter, Ignatius of Antioch,
-Nicholas) still need their proper texts hand-authored rather than resolving
-through a Common. On the 1962 calendar only Sylvester I does.
+Missal by design, not a gap.
+
+St. Ignatius of Antioch, the Chair of St. Peter and St. Nicholas have their own
+Masses in both calendars. The modern ones follow the 1974 *Graduale Romanum*:
+
+| Day | Mass | Pages |
+| --- | --- | --- |
+| February 22 | The Chair of St. Peter | 548–550 |
+| October 17 | St. Ignatius of Antioch | 616–617 |
+| December 6 | St. Nicholas | 627 |
+
+- The *Graduale* gives the Chair of St. Peter an Alleluia and no Tract. In Lent
+  the app shows the Tract of the Common of Apostles (pp. 432–433).
+- December 31 keeps the Mass of the Christmas octave in both calendars and names
+  St. Sylvester I in a commemoration, except on a Sunday. The 1974 *Graduale*
+  lists chants for him (p. 639), but the General Instruction of the Roman Missal
+  (no. 355a) keeps the Mass of the day within the octave.
 
 Both calendars intentionally reuse a single authored chant under more than one
 key/Sunday where the Graduale itself repeats the same text (e.g. modern
@@ -151,8 +164,9 @@ in both calendars against published dates. The tests use only Node.js built-ins.
 ### Proper Mass tests
 
 Run `node tests/proper-masses-tests.cjs` from the repository root. It checks the
-1962 Masses of St. Ignatius, the Chair of St. Peter and St. Nicholas: their dates,
-the chants the page offers, and that the Latin shown matches the words sung.
+Masses of St. Ignatius, the Chair of St. Peter and St. Nicholas in both calendars:
+their dates, the chants the page offers, and that the Latin shown matches the words
+sung.
 
 ### Liturgical day tests
 

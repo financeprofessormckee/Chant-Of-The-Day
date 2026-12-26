@@ -143,6 +143,24 @@ test('every martyr is red in both calendars', () => {
   assert.equal(resolve('modern', '2027-11-22').color, 'red');
 });
 
+// GCatholic's 1962 calendars commemorate St. Sylvester on Tuesday, December 31, 2024,
+// and not on Sunday, December 31, 2028:
+// https://gcatholic.org/calendar/2024/Extraordinary-en (and 2028)
+test('1962 December 31 keeps the octave Mass and commemorates St. Sylvester, except on a Sunday', () => {
+  for (const date of dates(2024, 2040)) {
+    const day = resolve('1962', date);
+    if (!date.endsWith('-12-31') || day.isSunday) {
+      assert.equal(day.commemoration, undefined, date);
+      continue;
+    }
+    assert.equal(day.commemoration, 'Commemoration of St. Sylvester I, Pope and Confessor', date);
+    assert.equal(day.sundayKey, 'puer-natus', date);
+    assert.deepEqual(titlesOn('1962', date), titlesOn('1962', '2026-12-25'), date);
+    assert.equal(prayersOn(date).entry, prayersOn('2026-12-25').entry, date);
+  }
+  assert.equal(resolve('1962', '2028-12-31').dayKey, 'sunday-octave-nativity');
+});
+
 // AAS p. 707, no. 8f.
 test('St. Anacletus is not in the 1962 calendar', () => {
   assert.equal(resolve('1962', '2027-07-13').rank, 'Feria');

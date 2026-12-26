@@ -20,7 +20,8 @@
  *     sundayKey,   // key of the Sunday governing this week (for ferial fallback)
  *     sundayTitle, // the name of the Sunday or feast that sundayKey stands for
  *     seasonKey,   // season-level fallback key
- *     fixedDate    // true for a fixed-date feast; other days never borrow its chants
+ *     fixedDate,   // true for a fixed-date feast; other days never borrow its chants
+ *     commemoration // a saint named on a day that keeps another Mass (Dec 31), or absent
  *   }
  *
  * The KEYS it emits (e.g. "rorate", "laetare", "ot-11") are the same keys used
@@ -158,6 +159,7 @@
   // `ofTheLord` marks the Feasts of the Lord, which take an Ordinary-Time Sunday.
   var SANCTORAL = {
     "2-2":  { key: "candlemas", ofTheLord: true, title: "The Presentation of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
+    "2-22": { key: "chair-peter", title: "The Chair of St. Peter, Apostle", rank: "Feast", link: "https://en.wikipedia.org/wiki/Chair_of_Saint_Peter" },
     "3-19": { key: "joseph", title: "Saint Joseph, Spouse of the Blessed Virgin Mary", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Saint_Joseph" },
     "3-25": { key: "annunciation", title: "The Annunciation of the Lord", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Annunciation" },
     "5-14": { key: "common-apostles", title: "St. Matthias, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Matthias" },
@@ -243,10 +245,12 @@
     "10-4": { key: "common-confessor", title: "St. Francis of Assisi", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Francis_of_Assisi" },
     "10-6": { key: "common-confessor", title: "St. Bruno, Priest", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Bruno_of_Cologne" },
     "10-15": { key: "common-virgin", title: "St. Teresa of Jesus (Ávila), Virgin and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila" },
+    "10-17": { key: "ignatius-antioch", title: "St. Ignatius of Antioch, Bishop and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Ignatius_of_Antioch" },
     "11-11": { key: "common-confessor-bishop", title: "St. Martin of Tours, Bishop", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Martin_of_Tours" },
     "11-16": { key: "common-virgin", title: "St. Gertrude, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Gertrude_the_Great" },
     "11-22": { key: "cecilia", commonKey: "common-virgin-martyr", title: "St. Cecilia, Virgin and Martyr", rank: "Optional Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Cecilia_of_Rome" },
     "11-25": { key: "common-virgin-martyr", title: "St. Catherine of Alexandria, Virgin and Martyr", rank: "Optional Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Catherine_of_Alexandria" },
+    "12-6": { key: "nicholas", title: "St. Nicholas, Bishop", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Saint_Nicholas" },
     "12-7": { key: "common-confessor-doctor", title: "St. Ambrose, Bishop and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Ambrose" },
     "12-13": { key: "common-virgin", title: "St. Lucy, Virgin and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Lucy_of_Syracuse" },
     "12-14": { key: "common-confessor-doctor", title: "St. John of the Cross, Priest and Doctor of the Church", rank: "Memorial", link: "https://en.wikipedia.org/wiki/John_of_the_Cross" },
@@ -365,8 +369,12 @@
           season: "christmas", color: "white", sundayKey: "ecce-advenit",
           sundayTitle: "The Epiphany of the Lord", seasonKey: "season-christmas" });
       }
+      // A memorial within the Christmas octave doesn't replace the Mass of the day
+      // (General Instruction of the Roman Missal, 355a), so St. Sylvester is only named.
+      var sylvester = date.getUTCMonth() === 11 && date.getUTCDate() === 31;
       return out({ key: "christmas-feria", title: "Christmas Time", season: "christmas",
         color: "white", sundayKey: "puer-natus", sundayTitle: "The Nativity of the Lord",
+        commemoration: sylvester ? "Commemoration of St. Sylvester I, Pope" : undefined,
         seasonKey: "season-christmas" });
     }
 

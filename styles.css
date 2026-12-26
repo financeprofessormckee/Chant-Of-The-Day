@@ -151,6 +151,7 @@ body {
   line-height: 1.15;
   color: var(--gold-soft);
 }
+.day-commemoration { margin: 4px 0 0; font-family: var(--serif); font-size: 1.05rem; }
 .day-link {
   display: inline-block;
   margin: 8px 0 0;
