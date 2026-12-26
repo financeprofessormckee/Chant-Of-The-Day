@@ -732,9 +732,16 @@ function resetPlayback() {
 // hides when only the introit exists, so un-populated feasts look unchanged.
 function renderProperTabs(parts, selected) {
   propersTabs.innerHTML = "";
+  // A deep link selects a tab only on initial load.
+  if (initialPart && parts.some(p => p.part === initialPart)) selected = initialPart;
   const sel = parts.find(function (p) { return p.part === selected; }) || parts[0];
   if (!sel) { propersTabs.hidden = true; return; }
   currentPart = sel.part;
+  const address = new URL(location.href);
+  if (address.searchParams.has("part") && address.searchParams.get("part") !== currentPart) {
+    address.searchParams.set("part", currentPart);
+    history.replaceState(null, "", address);
+  }
   if (parts.length < 2) { propersTabs.hidden = true; }
   else {
     propersTabs.hidden = false;
@@ -748,6 +755,9 @@ function renderProperTabs(parts, selected) {
         Array.from(propersTabs.children).forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
         currentPart = p.part;
+        const url = new URL(location.href);
+        url.searchParams.set("part", currentPart);
+        history.replaceState(null, "", url);
         renderEntry(p.entry, p.from);
       });
       propersTabs.appendChild(btn);
@@ -857,7 +867,8 @@ function selectVersion(v, silent) {
   }
   try { localStorage.setItem("chant-calendar", v); } catch (_) { /* private mode */ }
   const url = new URL(location.href);
-  if (v === "modern") url.searchParams.delete("cal"); else url.searchParams.set("cal", v);
+  // Resolve bare URLs from preferences first, then pin the displayed calendar.
+  url.searchParams.set("cal", v);
   history.replaceState(null, "", url);
   // Commons and Mass Ordinary mode never reach here (their calendarVersion
   // toggle is hidden and so unclickable), but Votive mode keeps the toggle
@@ -1296,10 +1307,11 @@ printBtn.addEventListener("click", () => window.print());
 function buildShareUrl() {
   const url = new URL(location.href);
   url.search = "";
-  const browse = BROWSE_MODES[currentMode];
+  const browse = BROWSE_MODES[contentMode];
   if (browse) url.searchParams.set(browse.param, browse.select.value);
   else url.searchParams.set("date", dateInput.value || currentIso());
-  if (currentVersion !== "modern") url.searchParams.set("cal", currentVersion);
+  url.searchParams.set("cal", currentVersion);
+  if (currentParts.some(p => p.part === currentPart)) url.searchParams.set("part", currentPart);
   return url.toString();
 }
 
@@ -1329,6 +1341,7 @@ populateOrdinarySelect();
 // A ?common= / ?votive= / ?ordinary= deep link boots straight into that browse
 // mode; anything else (including ?date=) opens the calendar.
 const initialParams = new URLSearchParams(location.search);
+let initialPart = initialParams.get("part");
 const initialBrowse = Object.keys(BROWSE_MODES).find((m) => {
   const key = initialParams.get(BROWSE_MODES[m].param);
   return key && BROWSE_MODES[m].isKey(key);
@@ -1343,3 +1356,4 @@ if (initialBrowse) {
   selectMode("calendar", true);
   show(currentIso());
 }
+initialPart = null;
