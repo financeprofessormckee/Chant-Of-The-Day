@@ -246,7 +246,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) JU(e.f!gwhgfffdgvFE)stus(fff) *(,) ut(dge) pal(gh)ma(g!jjjvH'GF.//ixfff!gwhg/hih.) (,) flo(ghf)ré(dgF'E)bit :(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (:) sic(dg)ut(gh) ce(h!iwj!kvJH//gih)drus,(hjHG'hffe.) (,) quae(ghf) in(fe~) Lí(ghF'E//fh)ba(h_g!jjjvH'G)no(g_[oh:h]f//hvGFgvFE) est,(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (;) mul(ff)ti(dgf)pli(f)cá(ixff/hihhghvGFg_[oh:h]e//hggf/ghg')bi(e)tur.(egf/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #777)",
       blurb: {
-        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts. The chant stops just before the psalm names the place that makes the flourishing possible.",
+        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts.",
         source: "Ps. 92:13 (Vulgate numbering Ps. 91:13) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -594,7 +594,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) DI(gg)co(g) au(g)tem(gh~) vo(hvGF//g.h!iwjg)bis(g.) *(,) a(gh)mí(jkjk)cis(ij) me(hjI'G)is :(g.) (;) ne(g) ter(hih)re(g)á(e)mi(ffg)ni(gvFED.) (,) ab(fg) his,(ghgh) qui(fg) vos(g.h!iwjg) per(f)se(ghg)quún(h!jj/hi~)tur.(g.) (::)",
       source: "Graduale Romanum (GregoBase #699)",
       blurb: {
-        text: "Dico autem vobis quotes Luke 12:4 but reshapes it. The verse in Luke reads \"Ne terreamini ab his qui occidunt corpus, et post hæc non habent amplius quid faciant,\" be not afraid of those who kill the body, and after that have no more that they can do. The antiphon replaces \"who kill the body, and after that have no more that they can do\" with the single word \"persequúntur,\" who persecute you, dropping both the specific mention of killing and Luke's explanation of why such enemies need not be feared.",
+        text: "Dico autem vobis quotes Luke 12:4 but reshapes it. The verse in Luke reads \"Ne terreamini ab his qui occidunt corpus, et post hæc non habent amplius quid faciant,\" be not afraid of those who kill the body, and after that have no more that they can do. The antiphon replaces \"who kill the body, and after that have no more that they can do\" with the single word \"persequúntur,\" who persecute you.",
         source: "Luke 12:4 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -877,7 +877,7 @@ window.COMMON_PROPERS = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Hic(f_e/f!gwh'!iv//jiihi) est(iv.hh/fgf.) (,) sa(f)cér(f!hh/ijHF'ivH'GEf./hfhhf/ge)dos,(e.) (;) quem(hh) co(h)ro(h)ná(h)vit(hi) * Dó(i_[oh:h]h/jij)mi(j)nus.(jvvIH'GE//f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #1118)",
       blurb: {
-        text: "Hic est sacerdos acclaims the bishop-martyr as the priest whom the Lord has crowned. In the Common, this compact Alleluia supplies its brief praise before the Gospel.",
+        text: "Hic est sacerdos acclaims the bishop-martyr as the priest whom the Lord has crowned. The crown is a traditional sign of martyrdom, so a single short verse honors him both as a priest and as a martyr.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -903,7 +903,7 @@ window.COMMON_PROPERS = {
       gabc: "(c3) IN(c)vé(ef'g)ni(f) *() Da(f)vid(fhffe.) (,) ser(f)vum(fiH'Gh) me(f_[oh:h]g_[oh:h]f_[oh:h])um,(f.) (:) ó(hhi)le(h)o(h) san(h)cto(hiH'GhvG'FEfe..) (,) un(hhf~)xi(hh) e(giH'G)um :(g.) (:) ma(hhi)nus(h) e(hi/ji)nim(ihh) me(f!hhhfivH'Gh)a(h.) (,) au(h)xi(h)li(h)á(hhi)bi(f)tur(e_[oh:h][ll:1]d) e(fhF'EfvED'e)i,(e[ll:1]d..) (:) et(ef~) brá(e)chi(e.f!gwhg)um(h) me(hg)um(hig'hvF'Ef.) (,) con(e)for(f)tá(f!hhhfivH'Gh)bit(g_[oh:h]f) e(efe___)um.(e.) (::)",
       source: "Graduale Romanum (GregoBase #779)",
       blurb: {
-        text: "Psalm 89 calls David God's servant and names the holy oil of his anointing. The Common of a Martyr Bishop Offertory continues with God's helping hand and strengthening arm, placing the Psalm's promise beside the bishop's witness.",
+        text: "In Psalm 89 God says that he has found David his servant and anointed him with holy oil, and he promises that his hand will help him and his arm will strengthen him. A bishop is also anointed with holy oil at his consecration, and the promised strength fits a bishop who held firm through martyrdom.",
         source: "Ps. 89:21-22 (Vulgate numbering Ps. 88:21-22) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C2b (Missale Romanum formulary)",
       },
     },
@@ -931,7 +931,7 @@ window.COMMON_PROPERS = {
       gabc: "(c3) EX(b)ál(dd)tent(ef~) e(f_devDC[ull:0]B.e_[oh:h]c/de)um(d.) *(;) in(d) ec(d)clé(fd/ef!hh/ihi)si(hgh)a(f_e) (,) ple(f!hhvFD.1fvEDe[ll:1]d)bis :(d.) (:) et(d) in(fe~) cá(eh)the(h)dra(hfhED.) (`) (fd/ef!hh/ig/hf/hi/kkkh..) (,) se(f)ni(fi)ó(iv.hhhjvIH'hvGF'g)rum(gf..) (;) lau(hh)dent(h) e(ihhf)um.(hhhf/hhhf/hhf.) (,) (de/f!hh/ijghf.0gxegFD.1) (::) ℣. Con(d)fi(d)te(f)án(hf/hhf/hhf/hhh)(,)(f!hhf/hhf/hhh//ihhf/hhf/hhh)tur(h.) (,) Dó(h)mi(h)no(ih//h'hh_f//hhf/hhe//gxfgED./[-0.5]hhjvIH.) (:) mi(d)se(d)ri(fe)cór(eh)di(h)ae(ih) (,) (hhh'/ih/!hg./[-0.5]i/jiih.0/[-0.5]j/kjjh.0/[-0.5]i/jiig./h/ihh//fh//ghFE'e[ll:1]d.0) (;) e(fdfED//f_d/ef!gwh'!iv)jus :(hg/ijIH.ghGF.) (:) et(f) mi(hfh)ra(h)bí(i)li(hi)a(hh) (,) e(hh//hhjvIG'hvF'Ef!hhivHG)jus(h.) (;) fí(hh)li(hih)is(h_f) () * hó(fh!ij)mi(hg)num.(hhhf/hhhf/hhf.) (,) (de/f!hh/ijghf.0gxegFD.1) (::)",
       source: "Graduale Romanum (GregoBase #1119)",
       blurb: {
-        text: "Psalm 107 supplies both halves of this gradual, but in reverse order: the antiphon body draws on verse 32, and the verse steps back to verse 31. The Gospel of the day, Matthew 16:13-19, gives the psalm's image of the chair of the ancients its pointed context, for it is the passage in which Christ tells Simon Peter, \"tu es Petrus, et super hanc petram aedificabo Ecclesiam meam,\" and hands him the keys of the kingdom.",
+        text: "Psalm 107 supplies both halves of this gradual, but in reverse order. The antiphon body draws on verse 32, and the verse steps back to verse 31. The Gospel of the day, Matthew 16:13-19, gives the psalm's image of the chair of the ancients a papal context, for it is the passage in which Christ tells Simon Peter, \"tu es Petrus, et super hanc petram aedificabo Ecclesiam meam,\" and hands him the keys of the kingdom.",
         source: "Ps. 107:32, 31 (Vulgate numbering Ps. 106:32, 31) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
       },
     },
@@ -970,7 +970,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) EC(gh/jij)ce(i.) *() de(ikj)di(i./jjj) ver(h)ba(ghg) me(h)a(hi/jhhg.) (,) in(gh/jij) o(j_h/k_[hl:1]j)re(j) tu(ikJ'I)o :(i.) (:) ec(g)ce(hihi') con(g)stí(h!iwj)tu(jjjvIH)i(gh) te(ghggf.0) (,) su(gh/jij)per(j) gen(jjjvIHivH~G~)tes,(hg..) (,) et(g) su(hi)per(i.h!iw!jvIH) re(f_[oh:h]g_[oh:h]f_[oh:h])gna,(f.) (:) ut(e[ll:1]d) e(g)vél(gh/ihi)las(g_[uh:l]h) et(f) dé(efghgh)stru(fd)as,(d_f) (,) et(c) ae(df)dí(f_eg//hhj)fi(g)ces(g_[uh:l]h) et(e) plan(egF~'E~)tes.(e.) (::)",
       source: "Graduale Romanum (GregoBase #358)",
       blurb: {
-        text: "Ecce dedi verba mea draws on Jeremiah 1:9-10, God's call to the prophet, but trims verse 10 considerably. The Vulgate reads six verbs: \"ut evellas, et destruas, et disperdas, et dissipes, et ædifices, et plantes\"; the chant keeps only four, dropping \"disperdas\" and \"dissipes,\" so the balance tips away from destruction and toward the final pair, to build and to plant. These words are sung as the Mass moves toward its Gospel, Matthew 16:13-19, in which Christ gives Peter authority to bind and loose on earth and in heaven.",
+        text: "Ecce dedi verba mea draws on Jeremiah 1:9-10, God's call to the prophet, but trims verse 10 considerably. The Vulgate reads six verbs, \"ut evellas, et destruas, et disperdas, et dissipes, et ædifices, et plantes,\" and the chant keeps only four, dropping \"disperdas\" and \"dissipes.\" The balance tips away from destruction and toward the final pair, to build and to plant. Those two verbs fit the pope's role, since in the Gospel just heard Christ builds his Church on Peter.",
         source: "Jer. 1:9-10 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
       },
     },
@@ -983,7 +983,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) TU(f) es(df) Pe(fgff)trus,(cdc.) *(;) et(d) su(ffg)per(f) hanc(f) pe(f_[oh:h]g_[oh:h]f_[oh:h])tram(f.) (;) ae(f)di(fg'h)fi(h_g)cá(g)bo(fgFD.1) (,) Ec(d)clé(ffg)si(f)am(fg/hg/h_g) me(fg!hvGF'g)am.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #666)",
       blurb: {
-        text: "Tu es Petrus quotes only the opening clause of Matthew 16:18, stopping at \"I will build my Church.\" The verse continues, \"and the gates of hell shall not prevail against it,\" and the following verse adds the promise of the keys of the kingdom of heaven. Both are left aside. The Mass formulary for a pope appoints Matthew 16:13-19 as the Gospel of the day, so the congregation has just heard the full passage, including those omitted lines, before receiving Communion with these words alone on their lips.",
+        text: "Tu es Petrus quotes only the opening clause of Matthew 16:18, stopping at \"I will build my Church.\" The verse continues, \"and the gates of hell shall not prevail against it,\" and the following verse adds the promise of the keys of the kingdom of heaven. The Mass formulary for a pope appoints Matthew 16:13-19 as the Gospel of the day, so the congregation has just heard the full passage before receiving Communion with these words alone on their lips.",
         source: "Matt. 16:18 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)",
       },
     },
@@ -1011,7 +1011,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) AL(d)le(d!gfg//hjh)lú(fg~){ia}.(g.) *(;) ij.(h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::) ℣. Tu(fg) es(g) sa(h)cér(ijhhg~)dos(g.) in(ih) ae(j_[hl:1]k_[hl:1]j_[hl:1])tér(jjjvIG'h)num,(h.) (;) se(hi!j'k)cún(kj~)dum(kjikJH'hg.) ór(ih/ij)di(hg)nem(gh/jkj//ikJH'hg.) (;) * Mel(d)chí(d!gfg//hjh)se(fg)dech.(g.) (;) (h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::)",
       source: "Graduale Romanum (GregoBase #477, Solesmes 1961, p. [4]); per Divinum Officium, Commune/C2.txt [Graduale].",
       blurb: {
-        text: "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and begins where the verse pivots: \"Tu es sacerdos in æternum secundum ordinem Melchisedech.\" What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
+        text: "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and focuses only on the eternal priesthood of today's bishop. What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
         source: "Ps. 110:4 (Vulgate numbering Ps. 109:4) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1199,7 +1199,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) AL(d)le(d!gfg//hjh)lú(fg~){ia}.(g.) *(;) ij.(h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::) ℣. Tu(fg) es(g) sa(h)cér(ijhhg~)dos(g.) in(ih) ae(j_[hl:1]k_[hl:1]j_[hl:1])tér(jjjvIG'h)num,(h.) (;) se(hi!j'k)cún(kj~)dum(kjikJH'hg.) ór(ih/ij)di(hg)nem(gh/jkj//ikJH'hg.) (;) * Mel(d)chí(d!gfg//hjh)se(fg)dech.(g.) (;) (h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::)",
       source: "Graduale Romanum (GregoBase #477)",
       blurb: {
-        text: "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and begins where the verse pivots: \"Tu es sacerdos in æternum secundum ordinem Melchisedech.\" What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
+        text: "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and focuses only on the eternal priesthood of today's bishop. What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
         source: "Ps. 110:4 (Vulgate numbering Ps. 109:4) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1229,7 +1229,7 @@ window.COMMON_PROPERS = {
       gabc: "(c2) AL(cd)le(c)lú(cfe!gh){ia}.(g.) *(;) ij.(fh!ivHGhvGFg.) (,) (fh!ivHGhvFDffg//cd!fvED'dc.) (,) (e!ghGE.ced/e[ll:1]ddc.) (::) ℣. Con(cd)fi(c)te(cfe)bún(fg)tur(g.) cae(gh!ij)li(iivHG.) (;) mi(g)ra(g)bí(g/hih)li(gf)a(f) tu(fvEDef!hvGF'fvEDef)a(e.) (,) Dó(e!fw!gvF'ED'ew!fvED')mi(cd'e)ne :(dc..) (:) ét(gfg)e(ihijg//jvIH'Fg.)(;)(gfgihijg//jvIH'F)nim(g'/hihhg.) (;) ve(g)ri(hih)tá(gf)tem(f) tu(fvEDef!hvGF'fvEDef)am(e./fgf'/gd//evDCdc..) (:) in(cd) ec(c)clé(c.d!ewfef)si(e)a(e.) *(,) san(fg)ctó(fe/fgf/gh)rum.(g.) (;) (fh!ivHGhvGFg.) (,) (fh!ivHGhvFDffg//cd!fvED'dc.) (,) (e!ghGE.ced/e[ll:1]ddc.) (::)",
       source: "Graduale Romanum (GregoBase #762)",
       blurb: {
-        text: "Psalm 89:6, the single verse quoted here, sits between lines about God's covenant with David and a verse describing God as glorified in the assembly of the saints. The chant lifts verse 6 alone and sets it as the Alleluia verse for any martyr's feast in Paschal Time.",
+        text: "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
         source: "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
@@ -1242,7 +1242,7 @@ window.COMMON_PROPERS = {
       gabc: "(c3) COn(e)fi(e/gih)te(h)bún(hih)tur(h.) *(,) cae(hhh/iji/kkklk)li(iji.) (;) mi(ei)ra(i)bí(i/jkj)li(ih)a(hkJIH'hg) tu(fi)a(i./[-0.5]kkk) (,) Dó(h!kki)mi(hg/hi!jvIH'i)ne,(ijIH'hg.) (:) et(e) ve(e/gih)ri(h)tá(h)tem(hgh) tu(hjihhf/h_g)am(hhhiHG.) (;) in(fhg) ec(h)clé(i)si(h)a(hji/jh) san(gf~)ctó(hihhe/hh/i_[oh:h]h)rum,(h.) (:) al(ih~)le(iv.hh/ih/ihhe//f!hhh)lú(fe~){ia},(efED.) (;) al(df)le(hv.iijh.1/ji/jhhe)(,)(f!hhhjvIH'GF'//hvGF'gvFE')lú(ef'g){ia}.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1382)",
       blurb: {
-        text: "Confitebuntur caeli draws a single verse from Psalm 89, lifting it out of a passage about God's covenant with David. The verses just before speak of God settling David's seed and throne forever, and two verses further on the psalm continues, \"Deus, qui glorificatur in consilio sanctorum,\" God glorified in the assembly of the saints. The chant takes the verse that falls between these two, letting its mention of truth in the church of the saints stand on its own.",
+        text: "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
         source: "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1255,7 +1255,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) LAe(f)tá(ggh)bi(g)tur(fe~) ju(f_[oh:h]g_[oh:h]f_[oh:h])stus(f.) *(,) in(fh~) Dó(h_g!jjh/jg/h_g)mi(fg!hvGF'g)no,(gf..) (;) et(fh) spe(j)rá(jlK'J)bit(jkjj/hih.) in(j) e(ixh_[oh:h]i_[oh:h]g_[oh:h])o :(gf..) (:) et(fg) lau(fg)da(f)bún(fdev_[oh:h]D~C~)tur(dc__) (,) o(fh)mnes(g!jjk) re(j)cti(ixj.h!iw!jvIG'hw!ivHG) cor(fg!hvGF'g)de,(gf..) (:) al(fh)le(j)lú(jk){ia},(jk!mv[oll:0{1]/LJ'lv[oll:}]/KJ.) (,) al(fh)le(ixgjvjh!iw!jvIG'hw!ivHG)lú(fg!hvGF'g){ia}.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #617)",
       blurb: {
-        text: "Laetabitur justus draws its single verse from the close of a psalm movement about persecutors being overthrown. The two verses immediately before it in Psalm 64 describe the enemies of the just rendered powerless: their tongues made weak, every man afraid, onlookers declaring the works of God. The communion antiphon lifts only that final, resolved verse, so what the psalm presents as a conclusion to the defeat of persecutors becomes, at a martyr's Mass in Paschal Time, a statement of where the martyr now stands. The double alleluia is not in the psalm text and belongs to the Paschal Time form of the chant.",
+        text: "Laetabitur justus takes only the final verse of Psalm 64. The verses before it describe persecutors whose own tongues fail them while onlookers are struck with fear and declare the works of God. The antiphon includes only that ending, so at a martyr's Mass it describes where the martyr now stands, rejoicing in the Lord. The double alleluia is added because it is Paschal Time.",
         source: "Ps. 64:11 (Vulgate numbering Ps. 63:11) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1270,7 +1270,7 @@ window.COMMON_PROPERS = {
       gabc: "(c2) AL(cd)le(c)lú(cfe!gh){ia}.(g.) *(;) ij.(fh!ivHGhvGFg.) (,) (fh!ivHGhvFDffg//cd!fvED'dc.) (,) (e!ghGE.ced/e[ll:1]ddc.) (::) ℣. Con(cd)fi(c)te(cfe)bún(fg)tur(g.) cae(gh!ij)li(iivHG.) (;) mi(g)ra(g)bí(g/hih)li(gf)a(f) tu(fvEDef!hvGF'fvEDef)a(e.) (,) Dó(e!fw!gvF'ED'ew!fvED')mi(cd'e)ne :(dc..) (:) ét(gfg)e(ihijg//jvIH'Fg.)(;)(gfgihijg//jvIH'F)nim(g'/hihhg.) (;) ve(g)ri(hih)tá(gf)tem(f) tu(fvEDef!hvGF'fvEDef)am(e./fgf'/gd//evDCdc..) (:) in(cd) ec(c)clé(c.d!ewfef)si(e)a(e.) *(,) san(fg)ctó(fe/fgf/gh)rum.(g.) (;) (fh!ivHGhvGFg.) (,) (fh!ivHGhvFDffg//cd!fvED'dc.) (,) (e!ghGE.ced/e[ll:1]ddc.) (::)",
       source: "Graduale Romanum (GregoBase #762)",
       blurb: {
-        text: "Confitebuntur caeli draws a single verse from Psalm 89, set at a hinge between two movements in the psalm. The verses just before it speak of God's oath to establish David's seed and throne forever; the verses just after ask who in the clouds can be compared to the Lord, and call God great and terrible above all them that are about him. The chosen verse turns from that covenant faithfulness toward the assembly of saints who declare his wonders, and that turning gives it a natural fitness as the alleluia verse for a martyr's feast.",
+        text: "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
         source: "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)",
       },
     },
@@ -1283,7 +1283,7 @@ window.COMMON_PROPERS = {
       gabc: "(c3) COn(e)fi(e/gih)te(h)bún(hih)tur(h.) *(,) cae(hhh/iji/kkklk)li(iji.) (;) mi(ei)ra(i)bí(i/jkj)li(ih)a(hkJIH'hg) tu(fi)a(i./[-0.5]kkk) (,) Dó(h!kki)mi(hg/hi!jvIH'i)ne,(ijIH'hg.) (:) et(e) ve(e/gih)ri(h)tá(h)tem(hgh) tu(hjihhf/h_g)am(hhhiHG.) (;) in(fhg) ec(h)clé(i)si(h)a(hji/jh) san(gf~)ctó(hihhe/hh/i_[oh:h]h)rum,(h.) (:) al(ih~)le(iv.hh/ih/ihhe//f!hhh)lú(fe~){ia},(efED.) (;) al(df)le(hv.iijh.1/ji/jhhe)(,)(f!hhhjvIH'GF'//hvGF'gvFE')lú(ef'g){ia}.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1382)",
       blurb: {
-        text: "Confitebuntur caeli draws a single verse from Psalm 89, lifting it out of a passage about God's covenant with David. The verses just before speak of God settling David's seed and throne forever, and two verses further on the psalm continues, \"Deus, qui glorificatur in consilio sanctorum,\" God glorified in the assembly of the saints. The chant takes the verse that falls between these two, letting the single mention of truth in the church of the saints carry the weight of a martyr's feast.",
+        text: "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
         source: "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1296,7 +1296,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) LAe(f)tá(ggh)bi(g)tur(fe~) ju(f_[oh:h]g_[oh:h]f_[oh:h])stus(f.) *(,) in(fh~) Dó(h_g!jjh/jg/h_g)mi(fg!hvGF'g)no,(gf..) (;) et(fh) spe(j)rá(jlK'J)bit(jkjj/hih.) in(j) e(ixh_[oh:h]i_[oh:h]g_[oh:h])o :(gf..) (:) et(fg) lau(fg)da(f)bún(fdev_[oh:h]D~C~)tur(dc__) (,) o(fh)mnes(g!jjk) re(j)cti(ixj.h!iw!jvIG'hw!ivHG) cor(fg!hvGF'g)de,(gf..) (:) al(fh)le(j)lú(jk){ia},(jk!mv[oll:0{1]/LJ'lv[oll:}]/KJ.) (,) al(fh)le(ixgjvjh!iw!jvIG'hw!ivHG)lú(fg!hvGF'g){ia}.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #617)",
       blurb: {
-        text: "Laetabitur justus draws on only the single closing verse of Psalm 64, setting aside what came before it. Verses 9 and 10 of that psalm describe persecutors whose tongues are made weak against them, onlookers troubled and afraid, and people who then declared the works of God and understood his doings. Verse 11 is the resolution of that whole movement, the just man's rejoicing and hope arriving as the outcome of a portrait of trial and divine vindication.",
+        text: "Laetabitur justus takes only the final verse of Psalm 64. The verses before it describe persecutors whose own tongues fail them while onlookers are struck with fear and declare the works of God. The antiphon includes only that ending, so at a martyr's Mass it describes where the martyr now stands, rejoicing in the Lord. The double alleluia is added because it is Paschal Time.",
         source: "Ps. 64:11 (Vulgate numbering Ps. 63:11) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1311,7 +1311,7 @@ window.COMMON_PROPERS = {
       gabc: "(c4) AL(fg~)le(g)lú(hghvGFhh){ia}.(g.) *(;) ij.(gj/ki/jh/ijHG.) (,) (gj/ki/jh/ijHG.) (,) (gji'___/jkkvJH'Gh_ihhg.) (::) ℣. San(fg~)cti(g) tu(hghvGF)i,(hhg) Dó(h!iwjjvIH'G)mi(fg)ne,(g.) (;) flo(g)ré(i_0[uh:l]jk)bunt(jji) sic(hg)ut(hih') lí(g)li(fg)um :(g.) (:) et(g) sic(ih)ut(jk) o(kvvJH'Gh/ii//kvvJH'G)dor(hih') bál(g)sa(fg)mi(g.) (:) e(ghghvGFhh)runt(g.) *(,) an(fg~)te(ghghvGFhh) te.(g.) (;) (gj/ki/jh/ijHG.) (,) (gj/ki/jh/ijHG.) (,) (gji'___/jkkvJH'Gh_ihhg.) (::)",
       source: "Graduale Romanum (GregoBase #800)",
       blurb: {
-        text: "Sancti tui florebunt draws its imagery from Osee 14:6-7, though it reshapes what it finds there. In Osee, the words are addressed to Israel as a people, promising that Israel shall spring as the lily and carry the smell of Lebanon. The chant redirects the same images to the martyrs, placing \"your saints\" where Israel stood, and changes the fragrance as well, replacing the smell of Lebanon with the odor of balsam, carried before the Lord.",
+        text: "Sancti tui florebunt draws its imagery from Osee 14:6-7, though it reshapes what it finds there. In Osee, the words are addressed to Israel as a people, promising that Israel shall spring as the lily and carry the smell of Lebanon. The chant redirects the same images to the martyrs, replacing Israel with \"your saints\" and the smell of Lebanon with the odor of balsam.",
         source: "Cf. Osee 14:6-7 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },

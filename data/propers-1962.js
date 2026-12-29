@@ -26,7 +26,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) DO(fe)lo(fg)ró(g)sa(gv.ff/ded.) (,) * et(f) la(dfe)cri(fg)má(gff)bi(df)lis(egF'E) es,(e.) (;) Vir(e[ll:1]d~)go(g) Ma(hj)rí(i!jw!kvJI'H//fhf/gh)a,(g.) (:) stans(df) jux(feg)ta(gefd) cru(cd)cem(d.) (,) Dó(f)mi(gh)ni(ixh.0/[-0.5]ivHG'h/ef'g) Je(gf/hhvGE'fd)su(d.) (;) Fí(dc)li(f)i(gh) tu(ixh.0/[-0.5]ivHG')i(ef'g) Red(g)em(df)ptó(efED.)(,)(ixf.0/[-0.5]hiHG'ge./ghGF'Ef_gF'E)ris.(e.) (::) ℣. Vir(h)go(ixjhhgh/ef'!geg!ivHGhvFDe.) (,) (ghF'Eghfff'1dfED'fg'h) (,) De(gf/gh)i(g) Gé(f)ni(ghgh)trix,(hgh'1f) (;) quem(e[ll:1]d) to(f_g//ef!hvGE'fd)tus(d.) (,) non(e) ca(c)pit(d) or(d!ff//fffdfvED'ef'g)bis,(ghhg.) (:) hoc(h) cru(gf/gh)cis(g) fert(fg) sup(f)plí(f)ci(ghgh)um,(hgh'1f) (,) au(f)ctor(e[ll:1]d) vi(f_g//ef!hvGE'fd)tae(d.) *(;) fa(cd!ff)ctus(fg) ho(g_[oh:h]f/hgh)mo.(hhf.) (,) (h_ghvFDgff'fvEC//dd[ull:1]c/da..) (,) (cd!fvvDC'd!ff/gff/ded.) (::)",
       source: "Graduale Romanum (GregoBase #1383)",
       blurb: {
-        text: "Dolorosa et lacrimabilis alludes to John 19:25 without quoting it directly: where that verse speaks of Mary standing by the cross in the third person, the Gradual turns toward her in the second person, addressing her directly as the one standing there. The day's Gospel, John 19:25-27, opens at that same moment, and the Gradual prepares it by first drawing the heart toward Mary herself. The verse, Virgo Dei Génitrix, quem totus non capit orbis, hoc crucis fert supplicium, auctor vitae factus homo, is not drawn from scripture but is a composed text, dwelling on the paradox of the Author of life made man and put to death.",
+        text: "Dolorosa et lacrimabilis alludes to John 19:25 without quoting it directly: where that verse speaks of Mary standing by the cross in the third person, the Gradual turns toward her in the second person, addressing her directly as the one standing there. The day's Gospel, John 19:25-27, opens at that same moment, and the Gradual prepares it by first drawing the heart toward Mary herself.",
         source: "Cf. John 19:25 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-09-15 (Missale Romanum formulary)",
       },
     },
@@ -946,7 +946,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) COn(d)vér(f/[1]{ix}f/g!hwi)te(gf)re(fgFD.1) *(,) Dó(dgf/gh)mi(g)ne(ixg./hiGF'fd/f_[oh:h]g_[oh:h]f._[oh:h]) (;) a(h)li(jj)quán(j)tu(ji)lum,(hgj.klkkj.0) (:) et(j) de(ixhi)pre(h_g)cá(h/jjjk)re(j.) (,) su(jk)per(j_h~) ser(ixjhi)vos(gh) tu(gf)os.(ixffh//giHF.1) (,) (fhg___jv.jjjhh//fhg/hggf.0) (z0::c3) ℣. Dó(h)mi(ih)ne(hvvGFhvGEff//gxde!fgF'EfvEDe.) (,) (fh/ih/ih/ijh.1) (;) re(h)fú(ih!kkh/ih!kkvIH)gi(h_ghvGF'g)um(gf..) (;) fa(h.i!jwk)ctus(ih) es(h.) no(gxfgFE.fgFD.1fvEDe[ll:1]d)bis,(d.) (:) a(d) ge(d)ne(d)ra(d)ti(d)ó(dfE'D)ne(ef) *(,) et(h) pro(h)gé(hiH'Fhhh)ni(h)e.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #1046)",
       blurb: {
-        text: "Convertere Domine aliquantulum takes its respond from verse 13 of Psalm 90 and its versicle from verse 1, moving backward through the psalm rather than forward. Verse 1 carries a superscription not quoted in the chant, \"A prayer of Moses the man of God,\" so the petition for refuge from generation to generation already has a name attached to it in the psalm itself. The versicle's phrase \"a generatione et progenie\" abbreviates the Vulgate's \"a generatione in generationem,\" drawing the same thought into a shorter form.",
+        text: "Convertere Domine aliquantulum takes its respond from verse 13 of Psalm 90 and its verse from verse 1. That opening verse calls the Lord a refuge from generation to generation, a shelter for every age and every people. The day's Gospel shows that shelter at work, as Christ has compassion on the crowd that has followed him for three days and feeds four thousand in the wilderness.",
         source: "Ps. 90:13, 1 (Vulgate numbering Ps. 89:13, 1) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1147,7 +1147,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) QUI(c) man(d)dú(ff)cat(f.) *() car(f)nem(f) me(gfhvGF)am,(f.) (;) et(f) bi(fg'h)bit(h_g) sán(hj)gui(j)nem(j) me(jhjvIH)um,(h.) (;) in(hg~) me(h!iwj) ma(ghGF'g)net,(gf..) (:) et(d) e(d!fff)go(d_c) in(fdf) e(gfg)o,(g.) (;) di(ixiihivHGh_g//hff)cit(f) Dó(f)mi(f_[oh:h]g_[oh:h]f_[oh:h])nus.(f.) (::)",
       source: "Graduale Romanum (GregoBase #798)",
       blurb: {
-        text: "Qui manducat meam carnem draws a single verse from a longer discourse in John 6, setting aside the surrounding promises of resurrection and everlasting life in verses 55, 58, and 59, and resting on verse 57 alone: the mutual indwelling of Christ and the communicant. The chant closes with \"dicit Dominus\", a phrase not present in the verse itself, making plain that these are the Lord's own words. Sung as a Communion antiphon, it accompanies the very action it describes.",
+        text: "Qui manducat meam carnem draws a single verse from a longer discourse in John 6, setting aside the surrounding promises of resurrection and everlasting life in verses 55, 58, and 59, and resting on verse 57 alone, the mutual indwelling of Christ and the communicant. The chant adds the phrase \"dicit Dominus,\" making it plain that these are the Lord's own words to those about to receive Communion.",
         source: "John 6:57 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1573,7 +1573,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) IM(fgffe)pro(cd)pé(ff)ri(f!gwhgh)um(hg__) *(,) ex(gh)spe(g)ctá(h!iwj)vit(g) Cor(g/jj//jjjhhg~) me(ixgih'ivGF')um(gffe.) (;) et(g) mi(h!iwj_i)sé(jkjjh)ri(h!iw!jvI'HG'h)am,(hg..) (:) et(f) sus(g)tí(gjji)nu(ikjj)i(j_i) (,) qui(i) si(ij)mul(i) me(ikjj)cum(j_i) con(ij)tri(ij)sta(j)ré(jvIH)tur(iki'/jkhhg.) (;) et(g!i'k~) non(k_[hl:1]ik) fu(ikjj'ji)it;(i.) (:) con(g/jjj)so(j)lán(ikjj)tem(jh~) me(iji) (,) quae(jkj)sí(jjjh)vi(hg/hih.) (;) et(f!h'j~) non(j_h/jjj//lvKJjv'1IH) in(hg~)vé(giihivHG'h)ni.(hg..) (::)",
       source: "Graduale Romanum (GregoBase #628)",
       blurb: {
-        text: "Improperium exspectavit cor meum takes Psalm 69:21's lament of a heart awaiting reproach and misery. It looks in vain for someone to grieve and comfort with the sufferer, as the verse says there was none.",
+        text: "Improperium exspectavit cor meum is the lament of a heart. In Psalm 69 the sufferer's heart awaits reproach and misery, and he looks in vain for anyone to grieve with him or comfort him. On the feast of the Sacred Heart those words become Christ's own, the lament of a Heart that loves and finds no one to console it.",
         source: "Ps. 69:21 (Vulgate numbering Ps. 68:21) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5.txt [Officium heading]; Divinum Officium, Pent02-5 (Missale Romanum formulary)",
       },
     },
@@ -1586,7 +1586,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) U(i)nus(ig) mí(ij)li(i)tum(g.) (,) * lán(h)ce(fe)a(f!gwh) la(g)tus(h) e(ij)jus(i) a(ij)pé(hf)ru(h)it,(g.) (;) et(i) con(h)tí(ij)nu(ih)o(h) ex(hf)í(hi)vit(i.) san(iji)guis(g') et(h) a(f_e/f!gw!hvGF'g)qua.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1356)",
       blurb: {
-        text: "Unus militum lancea latus ejus aperuit remembers John's account of the soldier opening Christ's side with a lance. John's Gospel tells that blood and water came forth.",
+        text: "Unus militum lancea latus ejus aperuit recalls the soldier who opened Christ's side with a lance, and the blood and water that came out at once. The wound in his side lies close to his Heart, which is why the Church sings this verse on the feast of the Sacred Heart. It is sung at Communion, as the faithful receive the Body and Blood that were given for them on the cross.",
         source: "John 19:34 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5.txt [Officium heading]; Divinum Officium, Pent02-5 (Missale Romanum formulary)",
       },
     },
@@ -1601,7 +1601,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) DO(d)mi(d)ná(efefhig'hvFE'e)bi(de)tur(e.) *(;) a(d) ma(efe)ri(f) us(f!hhh/ijhhvF'Egihh)que(f) ad(f) ma(f_[oh:h]g_[oh:h]f_[oh:h])re,(f.) (:) et(ijIHih) a(fh) flú(h)mi(feh)ne(hig'/hf.) (;) us(fh)que(h) ad(g) tér(h)mi(f)nos(d.) (,) or(dfe___/hgh)bis(f) ter(e)rá(de)rum.(d!ewfef//highf.dfe/fee[ll:1]d.0) (::) ℣. Et(d) ad(d)o(fe)rá(eh)bunt(h) e(hi)um(ihhf/hiHG.hiFD.1) (,) (f!hhi/hhf/hiHG.hiFD.1) (,) (fdfED//fd/ef/hh/ig/hf/hi/kkkh..) (;) o(f)mnes(hg) re(hih)ges(hf) ter(ffe)rae :(gxe_f_d_2//f_e/fgF'ED'dfvEDe[ll:1]d..) (:) o(fdfED)mnes(d.) Gen(fd/ef!hh/i!jwkI'H)tes(hiHF.1) (;) sér(gxgg//gg)vi(d)ent(efe/ffe.) * e(fhG'F//hhh)i.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #583)",
       blurb: {
-        text: "Psalm 72 gives God's anointed ruler a reign from sea to sea and from the river to the ends of the earth. The Gradual continues with the worship of earthly kings and the service of all nations before him.",
+        text: "Dominabitur a mari comes from Psalm 72, which gives God's anointed ruler a reign from sea to sea and from the river to the ends of the earth. In the verse all the kings of the earth adore him and all nations serve him. On the feast of Christ the King, the Church sings these words of Christ, whose kingship reaches over every earthly king.",
         source: "Ps. 72:8; Ps. 79:11 (Vulgate numbering Ps. 71:8; Ps. 79:11) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-10-DU (Missale Romanum formulary)",
       },
     },
@@ -1721,7 +1721,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) A(d_cd)scén(d!ewf)dit(gh) *(,) De(h!iwj/ki'jvHG'hwihi)us(ih..) (;) in(dh/ih) ju(hjhhg)bi(ghgh)la(gfg)ti(gh)ó(j_i/jjj_gjvIH'hg)ne,(ghggf.0) (:) Dó(dh/ih)mi(h!jjh/jggfg)nus(gf..) (,) in(hg~) vo(h_g/jhhfg)ce(f_df) tu(fgf)bae,(fgf.) (;) al(fff_d/f/[1]{/[-1]ix}f/hiH'GF'fe~)le(ghGF'ge/f_d)(,)(fge/fhGF'fd//gf'/gff)lú(dc~){ia}.(d/fff_d/fff/d_[oh:h]e_[oh:h]d._[oh:h]) (::)",
       source: "Graduale Romanum (GregoBase #211)",
       blurb: {
-        text: "Psalm 47:6 supplies the central line, describing God's ascent, while the chant adds Alleluia to the psalm's words. The surrounding verses move from God's inheritance among the nations to the summons to sing praise and the declaration that God is king over all the earth.",
+        text: "Ascendit Deus takes its line from Psalm 47:6, \"God is ascended with jubilee, and the Lord with the sound of trumpet.\" On the Sunday after the Ascension, the psalm's words describe Christ, who has just ascended to the Father. The psalm goes on to call God king over all the earth, seated on his holy throne.",
         source: "Ps. 47:6 (Vulgate numbering Ps. 46:6) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -1822,7 +1822,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) PA(f)scha(f!hgh) no(f)strum(e.[ll:1]d!ewfd.1) *(;) im(fe~)mo(f)lá(gh)tus(gvFE'fwgfg) est(gf..) Chri(f)stus,(fe/fdf.) (,) al(f)le(f)lú(fhG~'F~){ia} :(f.) (:) í(d)ta(fffvDC'dff/hg/hf)que(f.) e(f)pu(fef)lé(fdec)mur(c.) (;) in(f) á(ghgh)zy(hgh)mis(gfg) sin(fd~)ce(fe)ri(f)tá(g)tis(f) et(e) ve(g_[uh:l]h)ri(gh)tá(f_[oh:h]g_[oh:h]f_[oh:h])tis,(f.) (:) al(f)le(f_d/fef_d)lú(d!ewf){ia},(c.) (,) al(dc~)le(f!gwh_ghvGF)lú(gh~){ia},(h.) (,) al(fg~)le(ixgiHG')lú(hggfg){ia}.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #952)",
       blurb: {
-        text: "Pascha nostrum immolatus est names Christ as the Passover sacrifice and calls the Church to keep the feast with sincerity and truth. The Easter Day Epistle begins by telling the Corinthians to put away the old leaven before giving those words their paschal meaning.",
+        text: "Pascha nostrum immolatus est comes from the same passage as the day's Epistle, 1 Corinthians 5:7-8. St. Paul calls Christ our Passover, who has been sacrificed, and tells the Church to keep the feast with sincerity and truth. The Passover lamb was sacrificed and then eaten, so the words fit the moment when the faithful come to receive the Lamb of God in Communion.",
         source: "1 Cor. 5:7-8 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc0-0.txt [Officium heading]; Divinum Officium, Pasc0-0 (Missale Romanum formulary)",
       },
     },
@@ -1863,7 +1863,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) MIt(ffg)te(f) * ma(gh)num(g) tu(f)am,(ghg.) (,) et(fvE~D~) co(f)gnó(g)sce(f) lo(f)ca(g) cla(e)vó(ixg!hwih)rum :(hg..) (:) et(fd~) no(f)li(g) es(h)se(g) in(f)cré(g)du(fe)lus(d.) (;) sed(fg) fi(f)dé(fg!hvGF'g)lis.(gf..) (::)",
       source: "Graduale Romanum (GregoBase #589)",
       blurb: {
-        text: "Mitte manum tuam draws on John 20:27, the verse in which Jesus invites Thomas to put his hand to the nail marks, but the antiphon reshapes what it borrows. Where the verse directs Thomas first to his finger and then to the wound in his side, the antiphon folds both gestures into one, directing the hand to the place of the nails, and the side is left aside. The day's Gospel runs from John 20:19 to 31, so those receiving Communion have already heard Thomas's demand in verse 25 and his confession in verse 28. The antiphon returns to the moment just before that confession, holding the congregation at the hinge of the story.",
+        text: "Mitte manum tuam draws on John 20:27, the verse in which Jesus invites Thomas to put his hand to the nail marks. Where the verse directs Thomas first to his finger and then to the wound in his side, the antiphon folds both gestures into one, directing the hand to the place of the nails. The day's Gospel has already told of Thomas's doubt and his confession. Now the congregation hears the same call to believe as they are about to receive the risen Lord themselves.",
         source: "John 20:27 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc1-0 (Missale Romanum formulary)",
       },
     },
@@ -1945,7 +1945,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) MO(f/g'h)di(g)cum(g.) *(,) et(g) non(f) vi(ghg)dé(h)bi(g)tis(gfg) me,(d.) (,) al(gh)le(f)lú(hji){ia} :(g.) (:) í(jjk)te(j)rum(j) mó(jhj)di(hiHG'h)cum,(hg..) (,) et(g) vi(gd)dé(g)bi(h)tis(ijhi) me,(g.) (:) qui(gh!ivHG'h)a(h_g) va(g)do(f) ad(e) Pa(f)trem,(efd.1) (;) al(g_[oh:h]f~)le(h)lú(j){ia},(i.) (,) al(j)le(hjI'G)lú(ghg___){ia}.(g.) (::)",
       source: "Graduale Romanum (GregoBase #813)",
       blurb: {
-        text: "Jesus tells his disciples that in a little while they will not see him, and then in another little while they will see him because he goes to the Father. The Communion after Easter repeats his words with alleluias.",
+        text: "Jesus tells his disciples that in a little while they will not see him, and then in another little while they will see him, because he goes to the Father. In these weeks after Easter his words look ahead to the Ascension. They also fit Communion, when the faithful no longer see the Lord once they have received him but are joined to him.",
         source: "John 16:16 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc3-0.txt [Officium heading]; Divinum Officium, Pasc3-0 (Missale Romanum formulary)",
       },
     },
@@ -3701,7 +3701,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) SUs(d)cé(ffg)pi(f)mus,(f.) *(,) De(ghg'/hg)us,(gv.fgFD.1) (,) mi(d)se(ffg)ri(f)cór(fg~)di(f)am(f) tu(fffvDC'dff/hghf)am(f.) (;) in(hj~) mé(j)di(kvJH)o(h) tem(f)pli(h) tu(gv.fhf/gh)i :(g.) (:) se(h)cún(hg~)dum(j) no(j)men(ij) tu(hhg)um,(h_g) De(fg!hvGF'g)us,(gf..) (;) i(ffg)ta(f) et(f) laus(ghg'hvG'F) tu(fv.ege/f_d)a(dc..) (;) in(fgf) fi(fg'h)nes(ixhjHG'hw!ivHG') ter(f)rae.(fffvDC.) (,) (fg!hvGF.e!g'h//fhg/hggf.0) (z0::c3) ℣. Sic(d)ut(d) au(fe~)dí(eh)vi(h)mus,(h_[oh:h]i_[oh:h]h_2[oh:h]//i_[oh:h]hjvHF.1) (,) (h_g/ijh'___jvIH'jvIH'//hvGF.) (:) i(f!h'i)ta(ih/jkihhf.) (,) et(f) ví(hfh)di(hhh)mus(h.f!gwh!iv.hi/jhh/iih.0) (:) in(d) ci(d)vi(d)tá(d)te(d) De(d)i(d) no(de)stri,(d.) (,) in(d) mon(d)te(d) san(dfE'D)cto(ef) *() e(fhG'Fhhh)jus.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #50)",
       blurb: {
-        text: "Suscepimus Deus draws from Psalm 48, reversing the order of its verses: the respond sings verses 10 and 11, while the verse reaches back to verse 9. The psalm's verse 9 closes with the words \"Deus fundavit eam in æternum\" (God hath founded it for ever), but the chant drops that clause, ending instead with \"in monte sancto ejus.\" The end of verse 11 is likewise trimmed, setting aside \"justitia plena est dextera tua\" (thy right hand is full of justice) and leaving the praise of God's name as the final thought.",
+        text: "Suscepimus Deus draws from Psalm 48, reversing the order of its verses: the respond sings verses 10 and 11, while the verse reaches back to verse 9. The psalm's verse 9 closes with the words \"Deus fundavit eam in æternum\" (God hath founded it for ever), but the chant drops that clause, ending instead with \"in monte sancto ejus.\" The end of verse 11 is likewise trimmed, setting aside \"justitia plena est dextera tua\" (thy right hand is full of justice).",
         source: "Ps. 48:10-11, 9 (Vulgate numbering Ps. 47:10-11, 9) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -3917,7 +3917,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(fe)ne(fg)dí(g)cta(gv.ff/ded.) (,) * et(f) ve(dfe)ne(fg)rá(gff)bi(df)lis(egF'E) es,(e.) (;) Vir(e[ll:1]d~)go(g) Ma(hj)rí(i!jw!kvJI'H//fhf/gh)a :(g.) (:) quae(df) si(feg)ne(gefd) ta(cd)ctu(d.) pu(f)dó(gh)ris(ixh.0/[-0.5]ivHG'h/ef'g) (;) in(gh~)vén(hfhhvGE'fd)ta(cd) es(d.) (,) ma(dc/[1]{/[-3]ix}fg'h)ter(h.0/[-0.5]ivHG'ef'g) Sal(g)va(df)tó(efED.)(,)(ixf.0/[-0.5]hiHG'ge./ghGF'Ef_gF'E)ris.(e.) (::) ℣. Vir(h)go(ixjhhgh/ef'!geg!ivHGhvFDe.) (,) (ghF'Eghfff'1dfED'fg'h) (,) De(gf/gh)i(g) Gé(f)ni(ghgh)trix,(hgh'1f) (;) quem(e[ll:1]d) to(f_g//ef!hvGE'fd)tus(d.) (,) non(e) ca(c)pit(d) or(d!ff//fffdfvED'ef'g)bis,(ghhg.) (:) in(f) tu(f)a(ghgh) se(h) clau(hgh'1f)sit(e[ll:1]d) (,) ví(f_g//ef!hvGE'fd)sce(cd)ra(d.) (;) * fa(cd!ff)ctus(fg) ho(g_[oh:h]f/hgh)mo.(hhf.) (,) (h_ghvFDgff'fvEC//dd[ull:1]c/da..) (,) (cd!fvvDC'd!ff/gff/ded.) (::)",
       source: "Graduale Romanum (GregoBase #392)",
       blurb: {
-        text: "Benedicta et venerabilis is sung between the Epistle and the Gospel, and its verse describes the one whom the whole world cannot contain enclosing himself in Mary's womb. The chant lets that image carry the text's attention toward Mary's blessedness, moving from its opening declaration to the mystery it unfolds.",
+        text: "Benedicta et venerabilis is sung between the Epistle and the Gospel, and it joins them. In the older Roman Missal the Epistle comes from the Song of Songs, \"Behold he cometh leaping upon the mountains,\" and the Gospel tells how Mary went with haste into the hill country, where the child leapt in Elizabeth's womb. The Gradual's verse names who is coming over those hills. He whom the whole world cannot contain is enclosed in Mary's womb.",
         source: "Divinum Officium, Commune/C10 (Missale Romanum formulary)",
       },
     },
@@ -4377,7 +4377,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) JU(e.f!gwhgfffdgvFE)stus(fff) *(,) ut(dge) pal(gh)ma(g!jjjvH'GF.//ixfff!gwhg/hih.) (,) flo(ghf)ré(dgF'E)bit :(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (:) sic(dg)ut(gh) ce(h!iwj!kvJH//gih)drus,(hjHG'hffe.) (,) quae(ghf) in(fe~) Lí(ghF'E//fh)ba(h_g!jjjvH'G)no(g_[oh:h]f//hvGFgvFE) est,(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (;) mul(ff)ti(dgf)pli(f)cá(ixff/hihhghvGFg_[oh:h]e//hggf/ghg')bi(e)tur.(egf/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #777)",
       blurb: {
-        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts. The chant stops just before the psalm names the place that makes the flourishing possible.",
+        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts.",
         source: "Ps. 92:13 (Vulgate numbering Ps. 91:13) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4662,7 +4662,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) AL(d)le(efdeffe)lú(df!hvGFhh){ia}.(e.) (;) * ij.(hvijj/h/ii//efE'Dffe.) (,) (h'/ig'hvF'ED'C[ull:0]B.e.f!gwhhvG'FEffe.) (::) ℣. Sol(eh)é(h_gfge)mni(fe)tas(e.) (,) glo(d)ri(efef)ó(hvGF'ge)sae(e.) (;) Vír(ei)gi(iv.jkj/!jvIHjh/ij)nis(i.) (,) Ma(ij)rí(ij/kljkvJIjvIH'i)ae,(i.) (;) ex(i) sé(ij)mi(i)ne(ij/kljkvJIjvIHii) (,) (eijvIH'hvGF'E) A(de)bra(effe)hae,(e.) (:) or(e)tae(ehg) de(hi) tri(i./jkjjvIH'Ghih)bu(i.) (,) Ju(hv.fhG'FE'Dfgffe)da,(e.) (:) cla(d)ra(efdeffe) ex(d) stir(df!hvGFhh)pe(e.) (;) * Da(hvijj/h/ii//efE'Dffe.)(,)(h'/ig'hvF'ED'C[ull:0]B.e.f!gwhhvG'FEffe)vid.(e.) (::)",
       source: "Graduale Romanum (GregoBase #420)",
       blurb: {
-        text: "Mary's Nativity receives an Alleluia that names her glorious solemnity and traces her descent through Abraham, Judah, and David. The verse celebrates her birth by placing it within a remembered ancestral line.",
+        text: "Mary's Nativity receives an Alleluia that names her glorious solemnity and traces her descent through Abraham, Judah, and David.",
         source: "Chant of the Day (this project's own chant entry)",
       },
     },
@@ -4796,7 +4796,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) BE(eef)ne(de)dí(gh)ci(g_[oh:h]f)te(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (,) * o(g)mnes(g) An(iij)ge(h)li(g) Dó(h)mi(g)ni(f) Dó(hih)mi(ghg___)num :(g.) (:) hy(g)mnum(g) dí(i_[uh:l]j)ci(h)te,(g.h!iwjiih.0) (;) et(h) su(iji)per(g)ex(h)al(g)tá(fg'h)te(g) e(efED'e)um(e[ll:1]d..) (,) in(fv.fffdeg_[uh:l]h) saé(gv.fg/hhg)cu(egff)la.(fe..) (::)",
       source: "Graduale Romanum (GregoBase #1127)",
       blurb: {
-        text: "Benedicite omnes Angeli draws from verse 58 of Daniel 3, part of a long canticle in which the three young men in the fiery furnace call each part of creation in turn to bless the Lord: works of the Lord, angels, heavens, waters, and so on through many verses. The antiphon lifts only the angels' verse from that litany, and it adjusts the wording: where the Vulgate reads \"laudate et superexaltate,\" the antiphon substitutes \"hymnum dícite, et superexaltáte,\" replacing \"praise\" with a call to sing a hymn. St. Jerome noted in his own time that this entire section of Daniel 3 was absent from the Hebrew manuscripts he knew.",
+        text: "Benedicite omnes Angeli draws from verse 58 of Daniel 3, part of a long canticle in which the three young men in the fiery furnace call each part of creation in turn to bless the Lord: works of the Lord, angels, heavens, waters, and so on through many verses. The antiphon lifts only the angels' verse from that litany, and it adjusts the wording: where the Vulgate reads \"laudate et superexaltate,\" the antiphon substitutes \"hymnum dícite, et superexaltáte,\" replacing \"praise\" with a call to sing a hymn.",
         source: "Dan. 3:58 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -4966,7 +4966,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Ví(f_e/f!gwh'!iv)de(jiihi)o(iv.hh/fgf.) (,) cae(fg)los(f) a(f)pér(f!hh/ijHF'ivH'GEf./hfhhf/ge)tos,(e.) (:) et(f) Je(ef)sum(f) stan(ffe/ffe/fc..)(,)(ef!hvvF'Ehhh)tem(ivH'Ghf..) (:) a(f) dex(f!h'i/jiihi)tris(iv.hh/fgf.) (,) vir(f)tú(f!hh/ijHF'ivH'GEf./hfhhf/ge)tis(e.) *(:) De(hh/i_[oh:h]h/jij)i.(jvvIH'GE//f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #561)",
       blurb: {
-        text: "Video caelos apertos draws on Acts 7:55, where Stephen, full of the Holy Spirit, sees the glory of God and Jesus standing on the right hand of God and cries out his vision to the council. The chant compresses his words: where the Vulgate has him say \"Ecce video cælos apertos, et Filium hominis stantem a dextris Dei,\" the chant reads \"Video caelos apertos, et Jesum stantem a dextris virtutis Dei,\" substituting the name Jesus for \"the Son of man\" and adding \"virtutis\" (power) before Dei. The verses marked as the chant's source end at verse 56, the moment the crowd rushes upon him, so the alleluia holds Stephen at the instant of his vision, just before the stoning begins.",
+        text: "Video caelos apertos draws on Acts 7:55, where Stephen, full of the Holy Spirit, sees the glory of God and Jesus standing on the right hand of God and cries out his vision to the council. The chant compresses his words. Where the Vulgate has him say \"Ecce video cælos apertos, et Filium hominis stantem a dextris Dei,\" the chant reads \"Video caelos apertos, et Jesum stantem a dextris virtutis Dei,\" substituting the name Jesus for \"the Son of man\" and adding \"virtutis\" (power) before Dei. The chant ends just before verse 56, when the crowd rushes upon him, so the alleluia holds Stephen at the instant of his vision.",
         source: "Acts 7:55-56 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -5007,7 +5007,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) EX(ffg)i(f)it(f.) *(,) ser(fg~)mo(f) in(f)ter(gh~) fra(h_fgvFED.g_[oh:h]e/fg)tres,(f.) (;) quod(f) di(f)scí(hf/gh/jj/kjk)pu(jij)lus(h_g) il(ixh/jjvHF.1ivHGhf)le(f.) (;) non(ixf!hhi/gjjj.h!iw!jvIG'hw!ivHG') mó(f)ri(ff//ff)tur.(f_c) (,) (fg!hvGF.e!g'h//fhg/hggf.0) (z0::c3) ℣. Sed :(d) Sic(fe) e(eh)um(h) vo(h)lo(h) ma(h)né(h)re,(ihhe./h_[oh:h]i_[oh:h]h_[oh:h]/ihhe.) (,) (hi!kv//lvKI'jvHF.1) (,) (h_g/ijh'___jvIH'jvIH'//hvGF.) (:) do(f!h'i)nec(ih/jkihhf) vé(f)ni(hfhhe/fd)am :(d.) (:) * tu(de'f) me(f) sé(fhGF')que(i)re.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff/dfe/!fee[ll:1]d.0) (::)",
       source: "Graduale Romanum (GregoBase #702)",
       blurb: {
-        text: "Exiit sermo draws from two verses of John 21 in reverse order, taking verse 23 as its body and verse 19 as its versicle. The body quotes only the first half of verse 23, the rumor that spread among the disciples, and omits the corrective sentence that follows in scripture: \"Et non dixit ei Jesus: Non moritur, sed: Sic eum volo manere donec veniam.\" That correction is not lost to the worshipper, however, because it appears in full in the day's Gospel, John 21:19-24, sung immediately after the Gradual.",
+        text: "Exiit sermo draws from two verses of John 21 in reverse order, taking verse 23 as its body and verse 19 as its versicle. The body quotes only the first half of verse 23, the rumor that spread among the disciples, and omits the corrective sentence that follows in scripture: \"Et non dixit ei Jesus: Non moritur, sed: Sic eum volo manere donec veniam.\" That correction is not lost to the worshipper, however, because it appears in full in the day's Gospel, which soon follows.",
         source: "John 21:23, 19 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-27 (Missale Romanum formulary)",
       },
     },
@@ -5020,7 +5020,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) AL(e)le(f)lú(hi~){ia}.(i_[oh:h]h/iggf.0) *(,) ij.(hv.iji./[-0.5]ef/h_f//hv.ghe/hhh.f!gwhf.1) (::) ℣. Hic(f_e/f!gwh'!iv//jiihi) est(iv.hh/fgf.) (,) di(f)scí(fg)pu(f)lus(f) il(f!hh/ijHF'ivH'GEf./hfhhf/ge)le,(e.) (:) qui(f) te(e)sti(f)mó(f)ni(f)um(f) pér(f)hi(ffe/ffe/fc..)(,)(ef!hvvF'E//hhi)bet(h) de(ivH'Ghf) his :(f.) (:) et(f) sci(f!h'i/jiihi)mus(iv.hh/fgf.) (,) qui(fg)a(f) ve(f!hh/ijHF'ivH'GEf./hfhhf/ge)rum(f) est(e.) (;) te(hh)sti(h)mó(h)ni(h)um(hi) *() e(i_[oh:h]h/jij)jus.(jvvIH'GE//f!gwhf.1) (::)",
       source: "Graduale Romanum (GregoBase #914)",
       blurb: {
-        text: "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only the testimony.",
+        text: "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only John's testimony.",
         source: "John 21:24 (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -5033,7 +5033,7 @@ window.PROPERS_1962 = {
       gabc: "(c4) JU(e.f!gwhgfffdgvFE)stus(fff) *(,) ut(dge) pal(gh)ma(g!jjjvH'GF.//ixfff!gwhg/hih.) (,) flo(ghf)ré(dgF'E)bit :(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (:) sic(dg)ut(gh) ce(h!iwj!kvJH//gih)drus,(hjHG'hffe.) (,) quae(ghf) in(fe~) Lí(ghF'E//fh)ba(h_g!jjjvH'G)no(g_[oh:h]f//hvGFgvFE) est,(fff/d_[oh:h]e_[oh:h]d._[oh:h]) (;) mul(ff)ti(dgf)pli(f)cá(ixff/hihhghvGFg_[oh:h]e//hggf/ghg')bi(e)tur.(egf/gffe.) (::)",
       source: "Graduale Romanum (GregoBase #777)",
       blurb: {
-        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts. The chant stops just before the psalm names the place that makes the flourishing possible.",
+        text: "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts.",
         source: "Ps. 92:13 (Vulgate numbering Ps. 91:13) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -5046,7 +5046,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) EX(h)i(hhh)it(f.) * ser(fg~)mo(e) in(fh)ter(gh~) fra(f_[oh:h]g_[oh:h]f_[oh:h])tres,(f.) (;) quod(e) di(f)scí(h)pu(hi)lus(i) il(ij)le(i_[oh:h]h) (,) non(hgh) mó(f)ri(fgf)tur :(efe.) (:) et(ef) non(fi) di(iji)xit(hiH'G) Je(f)sus :(hv.ijIH.) (,) Non(hgh) mó(f)ri(fgf)tur :(efe.) (:) sed :(e) Sic(f) e(fi)um(i) vo(ij)lo(h) ma(h)né(f!gw!hvG'FE'f)re,(fe..) (;) do(f_ef)nec(edf) vé(f)ni(f!gwh_f)am.(f.) (::)",
       source: "Graduale Romanum (GregoBase #781)",
       blurb: {
-        text: "Exiit sermo takes its text from John 21:23, the verse where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality. This same passage, John 21:19-24, is the Gospel read at this Mass, so the communion draws the congregation back to a word they have just heard, with its quiet insistence on what Jesus did and did not say.",
+        text: "Exiit sermo takes its text from John 21:23, the verse where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality.",
         source: "John 21:23 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-27 (Missale Romanum formulary)",
       },
     },
@@ -5061,7 +5061,7 @@ window.PROPERS_1962 = {
       gabc: "(c3) A(dd)ni(d)ma(d) no(ded//d'd)stra,(d_b/dec'/de[ull:0]b'/cbba.) *(;) sic(d)ut(f) pas(hf/hhh)ser,(h.) (,) e(h_g/i!jwk)ré(i_[oh:h]h)pta(h) est(hihh/fgf.) (;) de(h_f) lá(h)que(hi)o(i) ve(ihhf)nán(gxhfgED')ti(d!f'h)um.(gyhighf.) (,) (de/f!hh/ijghf.gxegFD.1) (::) ℣. Lá(d)que(gxf)us(fh/ih/i_[oh:h]hivFD'//fh.ivFD'f!hfg.) (,) (fh/ih/i_[oh:h]h//ivFD'e_[oh:h][ll:1]d.0ddd!f_h/ijh.1) (,) con(hi'j)trí(i_[oh:h]h)tus(h) est,(hg/i_[oh:h]hjvIH'Ghf..) (:) et(hh) nos(h) li(h)be(h)rá(ih/ij_hih/ij_ij//hi/jij)ti(jh/jkihhf.) (,) su(hf/hhh)mus :(h.f!gwh!iv.hi/jhh/iih.0) (:) ad(hhi)ju(h)tó(hi)ri(h)um(hf~) no(hi)strum(h.) (,) in(hf~) nó(hi)mi(h)ne(hh) Dó(hih/ihjvIG'hvF'Ef!hhivHG)mi(hg)ni,(h.) (;) qui(hh) fe(h)cit(h) cae(ivHF)lum(f.) *(,) et(f!h'i) ter(hgiHF)ram.(f.//de/f!hh/ijghf.gxegFD.1) (::)",
       source: "Graduale Romanum (GregoBase #432)",
       blurb: {
-        text: "Both verses 7 and 8 of Psalm 124 belong to this gradual, giving it two distinct movements. The respond carries the image of the sparrow freed from the snare, while the following verse, \"Adjutorium nostrum in nomine Domini, qui fecit cælum et terram,\" names the ground of that deliverance: help is in the Lord who made heaven and earth. The psalm's preceding verses, which speak of enemies' teeth and an overpowering torrent, are left aside; the chant enters only at the moment of escape and resolution.",
+        text: "Anima nostra takes its words from Psalm 124, where the soul escapes like a sparrow from the fowler's snare. The psalm's last verse names the reason for that deliverance, \"Our help is in the name of the Lord, who made heaven and earth.\" On this feast the freed sparrow is an image of the children of Bethlehem, whom Herod could kill but could not hold.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -5074,7 +5074,7 @@ window.PROPERS_1962 = {
       gabc: "(c2) AL(c)le(cfe)lú(fg~){ia}.(g.) *(,) ij.(ffg/e!g'h//fhg___!hwi_[oh:h]g.e.[ll:1]d!ewf/gffc) (,) (fffd//fe/gffvD'Cd_eddc.) (::) ℣. A(cfe)ni(fg)ma(g) no(ghF'Ef_g)stra(g.) (;) sic(g)ut(g) pas(g)ser(i.g!hw!ivHG') e(g)ré(ghF'E)pta(f_g) est(ghfgvFEfe..) (;) de(f) lá(e.f!gwh)que(hg)o(ghFDgv) ve(g)nán(gffvE'DC)ti(fg)um :(g.) (:) lá(cfe)que(fg)us(g) con(gh)trí(g!hwi/jiig!hwi_[oh:h]hivHG)tus(h_g) est,(g.) (:) et(g) nos(i.g!hwi_[oh:h]hivHGh_g) li(g)be(gf)rá(g)ti(dfe) () * su(fg)mus.(g.) (,) (ffg/e!g'h//fhg___!hwi_[oh:h]g.e.[ll:1]d!ewf/gffc) (,) (fffd//fe/gffvD'Cd_eddc.) (::)",
       source: "Graduale Romanum (GregoBase #1302)",
       blurb: {
-        text: "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own.",
+        text: "Anima nostra takes its words from Psalm 124, where the soul escapes like a sparrow from the fowler's snare. The psalm's last verse names the reason for that deliverance, \"Our help is in the name of the Lord, who made heaven and earth.\" On this feast the freed sparrow is an image of the children of Bethlehem, whom Herod could kill but could not hold.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
@@ -5087,7 +5087,7 @@ window.PROPERS_1962 = {
       gabc: "(f3) A(ce)ni(ef)ma(f) *() no(f/hhh_f/hjIH'ihh'hhvF'Ef!gwhf)stra,(f.) (;) sic(f!hfh)ut(ef) pas(f!gwh/ih)ser,(f!hfh.) (,) e(ef)ré(hi)pta(ij) est(kxhj/kjji.) (;) de(kxh.i!jwk_[hl:1]j) lá(jji)que(ih)o(h!iwjihh/fgf.) (,) ve(hhi)nán(kxjkij)ti(h_f)um :(fhF'Ef.) (:) lá(fh)que(hhh//hv.hhh)us(fh) con(hih)trí(hi)tus(kxi./jki) est,(h.) (:) et(iv.hhhi) nos(ijhh/fgf.) (,) li(h_g)be(gihh)rá(iv.hjIH'hf/hih)ti(hv.hhh//hv.hhh) (,) su(f)mus.(f!hhh_f/hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::)",
       source: "Graduale Romanum (GregoBase #1031)",
       blurb: {
-        text: "Anima nostra takes both verses 7 and 8 of Psalm 124:7-8. The image of a sparrow freed from the fowler's snare gives way to the confession that the snare is broken and deliverance has come. The psalm's earlier images of enemies' teeth and an overwhelming torrent are left outside the chant, which begins at the moment of escape.",
+        text: "Anima nostra takes its words from Psalm 124, where the soul escapes like a sparrow from the fowler's snare. The psalm's last verse names the reason for that deliverance, \"Our help is in the name of the Lord, who made heaven and earth.\" On this feast the freed sparrow is an image of the children of Bethlehem, whom Herod could kill but could not hold.",
         source: "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)",
       },
     },
